@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:26:21+00:00",
+  "generated_at": "2026-11-29T10:23:15+00:00",
   "count": 43,
   "apps": [
     {
@@ -26,7 +26,7 @@
       "repository_url": "https://github.com/Chevey339/kelivo",
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "license": "AGPL-3.0",
-      "stars": 4813,
+      "stars": 4829,
       "has_hap": true
     },
     {
@@ -36,6 +36,15 @@
       "description": "幻瞳界域 · HarmonyOS 全景与 HDR 视频播放器 · HAP 下载与版本更新日志",
       "license": "",
       "stars": 1,
+      "has_hap": true
+    },
+    {
+      "app_name": "Tangyuan-Audiobook",
+      "repository": "Gentleman-Yuan/Tangyuan-Audiobook",
+      "repository_url": "https://github.com/Gentleman-Yuan/Tangyuan-Audiobook",
+      "description": "鸿蒙有声书客户端 · 仅分发安装包与更新日志，不含源码",
+      "license": "",
+      "stars": 2,
       "has_hap": true
     },
     {
@@ -75,12 +84,12 @@
       "has_hap": true
     },
     {
-      "app_name": "Cexing",
-      "repository": "Starfie1d1272/Cexing",
-      "repository_url": "https://github.com/Starfie1d1272/Cexing",
-      "description": "策星 · Cexing — HarmonyOS 原生代理客户端，集成 Mihomo Smart 与 Zashboard",
-      "license": "GPL-3.0",
-      "stars": 4,
+      "app_name": "KaihongFileManager",
+      "repository": "Positive2007/KaihongFileManager",
+      "repository_url": "https://github.com/Positive2007/KaihongFileManager",
+      "description": "KaihongOS (OpenHarmony) x86 本地文件管理器 - ArkTS 纯本地应用，含签名 HAP",
+      "license": "MIT",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -93,39 +102,21 @@
       "has_hap": true
     },
     {
-      "app_name": "EhViewer-Harmony",
-      "repository": "Timk-ztls/EhViewer-Harmony",
-      "repository_url": "https://github.com/Timk-ztls/EhViewer-Harmony",
-      "description": "EhViewer ported to HarmonyOS (ArkTS / API 20) 为爱发电",
-      "license": "GPL-3.0",
-      "stars": 3,
-      "has_hap": true
-    },
-    {
       "app_name": "ArkClash",
       "repository": "VOD-Studio/ArkClash",
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 55,
+      "stars": 59,
       "has_hap": true
     },
     {
-      "app_name": "v2raym-hos",
-      "repository": "ansun1714/v2raym-hos",
-      "repository_url": "https://github.com/ansun1714/v2raym-hos",
-      "description": "HarmonyOS 上的 V2rayM 客户端：ArkTS UI + mihomo (Go) 内核 + NAPI 桥 + 系统 VPN 扩展。非官方项目，与 v2rayNG / mihomo 无隶属关系。",
-      "license": "GPL-3.0",
-      "stars": 3,
-      "has_hap": true
-    },
-    {
-      "app_name": "way-harmonyos",
-      "repository": "being123321/way-harmonyos",
-      "repository_url": "https://github.com/being123321/way-harmonyos",
-      "description": "非官方鸿蒙移植的 xray 客户端（HarmonyOS / ArkTS，内核 aimalygin/xray-rust）。供个人学习与技术研究。",
-      "license": "MPL-2.0",
-      "stars": 4,
+      "app_name": "mute",
+      "repository": "azhuge233/mute",
+      "repository_url": "https://github.com/azhuge233/mute",
+      "description": "HarmonyOS client for Weibo with keyword and author filtering",
+      "license": "",
+      "stars": 1,
       "has_hap": true
     },
     {
@@ -144,6 +135,24 @@
       "description": "AnyShort (anyshort.net) ported to HarmonyOS - ArkUI native rewrite with GitHub Actions HAP build",
       "license": "",
       "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "PiliNara",
+      "repository": "dev4harmony/PiliNara",
+      "repository_url": "https://github.com/dev4harmony/PiliNara",
+      "description": "PiliNara ported to HarmonyOS (ohos-Flutter). PiliPlus-based ohos platform layer merged into the PiliNara product codebase.",
+      "license": "GPL-3.0",
+      "stars": 85,
+      "has_hap": true
+    },
+    {
+      "app_name": "pure_live_ohos",
+      "repository": "docomola/pure_live_ohos",
+      "repository_url": "https://github.com/docomola/pure_live_ohos",
+      "description": "纯粹直播 Pure Live 的 HarmonyOS NEXT 鸿蒙原生移植版 (AGPL-3.0 fork of liuchuancong/pure_live)",
+      "license": "AGPL-3.0",
+      "stars": 6,
       "has_hap": true
     },
     {
@@ -170,7 +179,7 @@
       "repository_url": "https://github.com/harmony-on-android/HOA",
       "description": "Run OpenHarmony hap on Android",
       "license": "",
-      "stars": 830,
+      "stars": 831,
       "has_hap": true
     },
     {
@@ -183,12 +192,12 @@
       "has_hap": true
     },
     {
-      "app_name": "ReadRss",
-      "repository": "junytang/ReadRss",
-      "repository_url": "https://github.com/junytang/ReadRss",
-      "description": "RSS reader for HarmonyOS",
-      "license": "GPL-3.0",
-      "stars": 0,
+      "app_name": "d2r-mobile",
+      "repository": "jhaizhou-ops/d2r-mobile",
+      "repository_url": "https://github.com/jhaizhou-ops/d2r-mobile",
+      "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
+      "license": "MIT",
+      "stars": 5396,
       "has_hap": true
     },
     {
@@ -228,15 +237,6 @@
       "has_hap": true
     },
     {
-      "app_name": "fusheng-yiji",
-      "repository": "light-FY/fusheng-yiji",
-      "repository_url": "https://github.com/light-FY/fusheng-yiji",
-      "description": "浮生一记 · 本地优先的日记 App：写字、贴图、地图标记、天气、时间筛选。数据只存在本机，导出为明文 zip。Android 已构建，HarmonyOS/iOS 工程就绪。",
-      "license": "MIT",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
       "app_name": "hmos-qwitter",
       "repository": "llnode/hmos-qwitter",
       "repository_url": "https://github.com/llnode/hmos-qwitter",
@@ -251,7 +251,7 @@
       "repository_url": "https://github.com/metasequoiaime/msime",
       "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
       "license": "GPL-3.0",
-      "stars": 1499,
+      "stars": 1504,
       "has_hap": true
     },
     {
@@ -372,21 +372,21 @@
       "has_hap": true
     },
     {
-      "app_name": "DengYing",
-      "repository": "xiao-hans/DengYing",
-      "repository_url": "https://github.com/xiao-hans/DengYing",
-      "description": "灯影 DengYing：无广告、无账号、无埋点的本地影视播放器。Kotlin Multiplatform + Compose Multiplatform 一套代码覆盖 Android / iOS / HarmonyOS 三端。A local video player built on Kotlin Multiplatform + Compose Multiplatform — one codebase across Android, iOS and HarmonyOS.",
-      "license": "",
+      "app_name": "immich-mesh-sync",
+      "repository": "yingchao6622/immich-mesh-sync",
+      "repository_url": "https://github.com/yingchao6622/immich-mesh-sync",
+      "description": "Cross-platform (Android / HarmonyOS 5·6·7 / iOS) full-mirror photo & Live Photo sync system for 100k+ assets built on Immich | 基于 Immich 的跨平台（安卓/纯血鸿蒙/iOS）10万+全量镜像与实况相册同步系统",
+      "license": "AGPL-3.0",
       "stars": 0,
       "has_hap": true
     },
     {
-      "app_name": "Tesslo",
-      "repository": "yuanbaobaoo/Tesslo",
-      "repository_url": "https://github.com/yuanbaobaoo/Tesslo",
-      "description": "Tesslo 是一个以 Scratch3 为核心、面向 HarmonyOS 平台的积木编程桌面应用。",
-      "license": "AGPL-3.0",
-      "stars": 1,
+      "app_name": "istore-pilot",
+      "repository": "zifeng-chen/istore-pilot",
+      "repository_url": "https://github.com/zifeng-chen/istore-pilot",
+      "description": "iStoreOS 路由管理全家桶：路由器 Python Agent + Android / HarmonyOS / iOS 三端原生客户端 + 浏览器控制台",
+      "license": "MIT",
+      "stars": 3,
       "has_hap": true
     }
   ]
