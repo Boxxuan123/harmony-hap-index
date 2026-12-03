@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T19:15:49+00:00",
-  "count": 48,
+  "generated_at": "2026-12-03T00:28:44+00:00",
+  "count": 44,
   "apps": [
     {
       "app_name": "CFLark-Harmony",
@@ -8,7 +8,7 @@
       "repository_url": "https://github.com/Bailin-Love/CFLark-Harmony",
       "description": "CFLark（CFLark-Harmony）：鸿蒙 HarmonyOS NEXT 原生 Cloudflare 节点优选工具（ArkTS/ArkUI，Stage 模型）。TCP 初筛 → 数据中心识别 → 下载测速 → 加权排序，支持 IPv6、域名端到端校验、edgetunnel 订阅自动上传与网络诊断；提供 HAP/APP 安装包。",
       "license": "",
-      "stars": 35,
+      "stars": 36,
       "has_hap": true
     },
     {
@@ -17,7 +17,7 @@
       "repository_url": "https://github.com/Chevey339/kelivo",
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "license": "AGPL-3.0",
-      "stars": 4857,
+      "stars": 4868,
       "has_hap": true
     },
     {
@@ -30,21 +30,12 @@
       "has_hap": true
     },
     {
-      "app_name": "Pokemon-SA-for-HarmonyOS",
-      "repository": "GoodNima/Pokemon-SA-for-HarmonyOS",
-      "repository_url": "https://github.com/GoodNima/Pokemon-SA-for-HarmonyOS",
+      "app_name": "Pokemon_SA_for_HarmonyOS",
+      "repository": "GoodNima/Pokemon_SA_for_HarmonyOS",
+      "repository_url": "https://github.com/GoodNima/Pokemon_SA_for_HarmonyOS",
       "description": "鸿蒙原生移植版宝可梦SA，基于PC原版，本仓库仅发布hap安装包。",
       "license": "",
       "stars": 9,
-      "has_hap": true
-    },
-    {
-      "app_name": "HType",
-      "repository": "HTypeOpensource/HType",
-      "repository_url": "https://github.com/HTypeOpensource/HType",
-      "description": "Open-source on-screen keyboard (IME) for HarmonyOS in ArkTS: German, English, Arabic, swipe typing, autocorrect",
-      "license": "MIT",
-      "stars": 0,
       "has_hap": true
     },
     {
@@ -71,16 +62,7 @@
       "repository_url": "https://github.com/LMV475/hap-installer",
       "description": "在手机上为鸿蒙应用签名、安装与管理调试证书，无需 PC。",
       "license": "Apache-2.0",
-      "stars": 25,
-      "has_hap": true
-    },
-    {
-      "app_name": "Huawei-Watch-Files",
-      "repository": "Leggerezza/Huawei-Watch-Files",
-      "repository_url": "https://github.com/Leggerezza/Huawei-Watch-Files",
-      "description": "Nothing's here 'cause I have finished nothing. See you later. BTW I'm an idiot on naming. Now here come some items",
-      "license": "",
-      "stars": 0,
+      "stars": 27,
       "has_hap": true
     },
     {
@@ -98,7 +80,16 @@
       "repository_url": "https://github.com/NaivG/bilimusic",
       "description": "基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器",
       "license": "AGPL-3.0",
-      "stars": 262,
+      "stars": 264,
+      "has_hap": true
+    },
+    {
+      "app_name": "PiliPro",
+      "repository": "Oearawa/PiliPro",
+      "repository_url": "https://github.com/Oearawa/PiliPro",
+      "description": "基于 PiliPlus 适配的鸿蒙版（HarmonyOS NEXT）第三方客户端，内置多线程拉流加速，提升高码率视频加载与拖动体验。",
+      "license": "GPL-3.0",
+      "stars": 2,
       "has_hap": true
     },
     {
@@ -125,34 +116,16 @@
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 68,
+      "stars": 69,
       "has_hap": true
     },
     {
-      "app_name": "ASFShortcut-HN",
-      "repository": "azhuge233/ASFShortcut-HN",
-      "repository_url": "https://github.com/azhuge233/ASFShortcut-HN",
-      "description": "ArchiSteamFarm client for HarmonyOS NEXT.",
+      "app_name": "mute",
+      "repository": "azhuge233/mute",
+      "repository_url": "https://github.com/azhuge233/mute",
+      "description": "HarmonyOS client for Weibo with keyword and author filtering",
       "license": "",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "HiloadSender",
-      "repository": "azhuge233/HiloadSender",
-      "repository_url": "https://github.com/azhuge233/HiloadSender",
-      "description": "PS4/5 payload sender for HarmonyOS (6.0+)",
-      "license": "",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "Wake-HarmonyOS",
-      "repository": "azhuge233/Wake-HarmonyOS",
-      "repository_url": "https://github.com/azhuge233/Wake-HarmonyOS",
-      "description": "Wake-on-LAN on HarmonyOS NEXT",
-      "license": "",
-      "stars": 0,
+      "stars": 1,
       "has_hap": true
     },
     {
@@ -171,15 +144,6 @@
       "description": "AnyShort (anyshort.net) ported to HarmonyOS - ArkUI native rewrite with GitHub Actions HAP build",
       "license": "",
       "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "pure_live_ohos",
-      "repository": "docomola/pure_live_ohos",
-      "repository_url": "https://github.com/docomola/pure_live_ohos",
-      "description": "纯粹直播 Pure Live 的 HarmonyOS NEXT 鸿蒙原生移植版 (AGPL-3.0 fork of liuchuancong/pure_live)",
-      "license": "AGPL-3.0",
-      "stars": 7,
       "has_hap": true
     },
     {
@@ -206,7 +170,7 @@
       "repository_url": "https://github.com/flypigJ/Tailscale-OHOS",
       "description": "MeshArc — Native Tailscale client for HarmonyOS NEXT. Connect devices, transfer files, and explore remote storage.",
       "license": "BSD-3-Clause",
-      "stars": 70,
+      "stars": 72,
       "has_hap": true
     },
     {
@@ -215,7 +179,7 @@
       "repository_url": "https://github.com/harmony-on-android/HOA",
       "description": "Run OpenHarmony hap on Android",
       "license": "",
-      "stars": 832,
+      "stars": 834,
       "has_hap": true
     },
     {
@@ -224,16 +188,25 @@
       "repository_url": "https://github.com/hashiqi12138/nxohos",
       "description": "Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline).",
       "license": "NOASSERTION",
+      "stars": 7,
+      "has_hap": true
+    },
+    {
+      "app_name": "balabala",
+      "repository": "hyfdracula/balabala",
+      "repository_url": "https://github.com/hyfdracula/balabala",
+      "description": "BalaBala — 100% 鸿蒙原生 (HarmonyOS NEXT API 26 / ArkTS) 开源 B 站第三方客户端，液态玻璃材质 + 物理弹簧动效，GPL-3.0",
+      "license": "GPL-3.0",
       "stars": 6,
       "has_hap": true
     },
     {
-      "app_name": "ReadRss",
-      "repository": "junytang/ReadRss",
-      "repository_url": "https://github.com/junytang/ReadRss",
-      "description": "RSS reader for HarmonyOS",
-      "license": "GPL-3.0",
-      "stars": 0,
+      "app_name": "d2r-mobile",
+      "repository": "jhaizhou-ops/d2r-mobile",
+      "repository_url": "https://github.com/jhaizhou-ops/d2r-mobile",
+      "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
+      "license": "MIT",
+      "stars": 5425,
       "has_hap": true
     },
     {
@@ -287,7 +260,7 @@
       "repository_url": "https://github.com/metasequoiaime/msime",
       "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
       "license": "GPL-3.0",
-      "stars": 1533,
+      "stars": 1554,
       "has_hap": true
     },
     {
@@ -296,7 +269,7 @@
       "repository_url": "https://github.com/muleos/BYKEY-release",
       "description": "BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。",
       "license": "",
-      "stars": 9,
+      "stars": 10,
       "has_hap": true
     },
     {
@@ -399,15 +372,6 @@
       "has_hap": true
     },
     {
-      "app_name": "Ehviewer_OHOS",
-      "repository": "suibianqwe/Ehviewer_OHOS",
-      "repository_url": "https://github.com/suibianqwe/Ehviewer_OHOS",
-      "description": "Ehviewer on Harmony OS，原生构建，纵享丝滑。还原安卓版多数功能，同时添加了一些实用功能。现已支持图片ocr翻译。",
-      "license": "NOASSERTION",
-      "stars": 65,
-      "has_hap": true
-    },
-    {
       "app_name": "Breeze-ohos",
       "repository": "tianmeng-xiu/Breeze-ohos",
       "repository_url": "https://github.com/tianmeng-xiu/Breeze-ohos",
@@ -417,12 +381,12 @@
       "has_hap": true
     },
     {
-      "app_name": "HarmoTail-Releases",
-      "repository": "wuwu888/HarmoTail-Releases",
-      "repository_url": "https://github.com/wuwu888/HarmoTail-Releases",
-      "description": "HarmoTail - Tailscale for HarmonyOS NEXT / 鸿蒙 Tailscale / 鸿蒙版 Tailscale 客户端",
-      "license": "",
-      "stars": 22,
+      "app_name": "Android-SSH-Codex",
+      "repository": "wkj2333666/Android-SSH-Codex",
+      "repository_url": "https://github.com/wkj2333666/Android-SSH-Codex",
+      "description": "Codex Desktop-style mobile UI that securely controls remote Codex over SSH on Android and OpenHarmony",
+      "license": "MIT",
+      "stars": 4,
       "has_hap": true
     },
     {
