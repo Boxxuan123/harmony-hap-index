@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T10:41:40+00:00",
-  "count": 40,
+  "generated_at": "2026-12-06T10:22:35+00:00",
+  "count": 43,
   "apps": [
     {
       "app_name": "couplet-daquan",
@@ -9,15 +9,6 @@
       "description": "门联大全 HarmonyOS HAP",
       "license": "",
       "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "DeepSeekGo-Harmony",
-      "repository": "APXS114514/DeepSeekGo-Harmony",
-      "repository_url": "https://github.com/APXS114514/DeepSeekGo-Harmony",
-      "description": "基于 DeepSeek 官方 Chat Demo 开发的第三方 HarmonyOS 客户端，支持系统语音输入、图片识字和系统分享。",
-      "license": "MIT",
-      "stars": 5,
       "has_hap": true
     },
     {
@@ -35,7 +26,7 @@
       "repository_url": "https://github.com/Chevey339/kelivo",
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "license": "AGPL-3.0",
-      "stars": 4898,
+      "stars": 4906,
       "has_hap": true
     },
     {
@@ -45,6 +36,24 @@
       "description": "幻瞳界域 · HarmonyOS 全景与 HDR 视频播放器 · HAP 下载与版本更新日志",
       "license": "",
       "stars": 1,
+      "has_hap": true
+    },
+    {
+      "app_name": "Tangyuan-Audiobook",
+      "repository": "Gentleman-Yuan/Tangyuan-Audiobook",
+      "repository_url": "https://github.com/Gentleman-Yuan/Tangyuan-Audiobook",
+      "description": "鸿蒙有声书客户端 · 仅分发安装包与更新日志，不含源码",
+      "license": "",
+      "stars": 2,
+      "has_hap": true
+    },
+    {
+      "app_name": "flux-usb-transfer",
+      "repository": "HaJiMiManBoo111/flux-usb-transfer",
+      "repository_url": "https://github.com/HaJiMiManBoo111/flux-usb-transfer",
+      "description": "Flux — Windows ↔ 鸿蒙电脑：一套键鼠 + 双向文件传输 + 剪贴板，走 USB 数据线（hdc），基于 Deskflow 1.27.0 源码级合并",
+      "license": "GPL-2.0",
+      "stars": 2,
       "has_hap": true
     },
     {
@@ -62,7 +71,34 @@
       "repository_url": "https://github.com/LMV475/hap-installer",
       "description": "在手机上为鸿蒙应用签名、安装与管理调试证书，无需 PC。",
       "license": "Apache-2.0",
-      "stars": 29,
+      "stars": 30,
+      "has_hap": true
+    },
+    {
+      "app_name": "Huawei-Watch-Files",
+      "repository": "Leggerezza/Huawei-Watch-Files",
+      "repository_url": "https://github.com/Leggerezza/Huawei-Watch-Files",
+      "description": "Nothing's here 'cause I have finished nothing. See you later. BTW I'm an idiot on naming. Now here come some items",
+      "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "bilimusic",
+      "repository": "NaivG/bilimusic",
+      "repository_url": "https://github.com/NaivG/bilimusic",
+      "description": "基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器",
+      "license": "AGPL-3.0",
+      "stars": 271,
+      "has_hap": true
+    },
+    {
+      "app_name": "PiliPro",
+      "repository": "Oearawa/PiliPro",
+      "repository_url": "https://github.com/Oearawa/PiliPro",
+      "description": "基于 PiliPlus 适配的鸿蒙版（HarmonyOS NEXT）第三方客户端，内置多线程拉流加速，提升高码率视频加载与拖动体验。",
+      "license": "GPL-3.0",
+      "stars": 2,
       "has_hap": true
     },
     {
@@ -89,7 +125,7 @@
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 76,
+      "stars": 80,
       "has_hap": true
     },
     {
@@ -120,24 +156,6 @@
       "has_hap": true
     },
     {
-      "app_name": "pure_live_ohos",
-      "repository": "docomola/pure_live_ohos",
-      "repository_url": "https://github.com/docomola/pure_live_ohos",
-      "description": "纯粹直播 Pure Live 的 HarmonyOS NEXT 鸿蒙原生移植版 (AGPL-3.0 fork of liuchuancong/pure_live)",
-      "license": "AGPL-3.0",
-      "stars": 7,
-      "has_hap": true
-    },
-    {
-      "app_name": "ha-companion-harmonyos",
-      "repository": "duanyudan86/ha-companion-harmonyos",
-      "repository_url": "https://github.com/duanyudan86/ha-companion-harmonyos",
-      "description": "面向 HarmonyOS NEXT 的 Home Assistant 原生伴侣应用。",
-      "license": "Apache-2.0",
-      "stars": 4,
-      "has_hap": true
-    },
-    {
       "app_name": "Bettbox-HarmonyOS",
       "repository": "end-web/Bettbox-HarmonyOS",
       "repository_url": "https://github.com/end-web/Bettbox-HarmonyOS",
@@ -161,7 +179,16 @@
       "repository_url": "https://github.com/harmony-on-android/HOA",
       "description": "Run OpenHarmony hap on Android",
       "license": "",
-      "stars": 837,
+      "stars": 838,
+      "has_hap": true
+    },
+    {
+      "app_name": "nxohos",
+      "repository": "hashiqi12138/nxohos",
+      "repository_url": "https://github.com/hashiqi12138/nxohos",
+      "description": "Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline).",
+      "license": "NOASSERTION",
+      "stars": 7,
       "has_hap": true
     },
     {
@@ -170,7 +197,16 @@
       "repository_url": "https://github.com/huixiao666/HarmonyOS-sing-box",
       "description": "sing-box for HarmonyOS: VpnExtensionAbility + Go core (unofficial)",
       "license": "GPL-3.0",
-      "stars": 0,
+      "stars": 1,
+      "has_hap": true
+    },
+    {
+      "app_name": "reddy",
+      "repository": "hyjprprr/reddy",
+      "repository_url": "https://github.com/hyjprprr/reddy",
+      "description": "Reddy 是一款基于 HarmonyOS NEXT / ArkTS 的 Redis 图形化客户端，面向手机、平板与 2in1 设备。应用把 Redis 的连接管理、键浏览、值编辑、命令控制台与服务器观测整合到一套自适应界面里，协议解析与数据路由均为自研实现，不依赖第三方 Redis 客户端库。",
+      "license": "Apache-2.0",
+      "stars": 1,
       "has_hap": true
     },
     {
@@ -219,12 +255,21 @@
       "has_hap": true
     },
     {
+      "app_name": "qilo-hap",
+      "repository": "llnode/qilo-hap",
+      "repository_url": "https://github.com/llnode/qilo-hap",
+      "description": "Qilo for HarmonyOS NEXT — Unsigned HAP Releases",
+      "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
       "app_name": "msime",
       "repository": "metasequoiaime/msime",
       "repository_url": "https://github.com/metasequoiaime/msime",
       "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
       "license": "GPL-3.0",
-      "stars": 1572,
+      "stars": 1580,
       "has_hap": true
     },
     {
@@ -252,24 +297,6 @@
       "description": "📱 一个基于 HarmonyOS 平台的 Electron 应用程序包（HAP）项目模板，提供完整的工具链和示例代码，帮助开发者将 Electron 应用无缝移植到鸿蒙设备。支持悬浮窗、系统权限管理、多窗口协同等鸿蒙原生特性，内置调试工具和权限配置指南。",
       "license": "",
       "stars": 56,
-      "has_hap": true
-    },
-    {
-      "app_name": "OrcaNext",
-      "repository": "real-LEONEAST/OrcaNext",
-      "repository_url": "https://github.com/real-LEONEAST/OrcaNext",
-      "description": "Native HarmonyOS NEXT companion for Orca. Manage coding agents, workspaces, and terminals on phones, tablets, and MateBook. Built with ArkTS and ArkUI.",
-      "license": "MIT",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "UUHarmony",
-      "repository": "real-LEONEAST/UUHarmony",
-      "repository_url": "https://github.com/real-LEONEAST/UUHarmony",
-      "description": "面向鸿蒙手机、平板和电脑的开源远程桌面与文件传输工具，兼容网易 UU 远程服务，支持多屏远控、端口映射与鸿蒙电脑屏幕共享。",
-      "license": "GPL-3.0",
-      "stars": 3,
       "has_hap": true
     },
     {
@@ -345,21 +372,21 @@
       "has_hap": true
     },
     {
+      "app_name": "Breeze-ohos",
+      "repository": "tianmeng-xiu/Breeze-ohos",
+      "repository_url": "https://github.com/tianmeng-xiu/Breeze-ohos",
+      "description": "HarmonyOS / OpenHarmony 原生漫画阅读器：ArkTS 应用 + Rust 编写的 QuickJS 插件引擎，移植自 Flutter 版 Breeze。",
+      "license": "GPL-3.0",
+      "stars": 1,
+      "has_hap": true
+    },
+    {
       "app_name": "Android-SSH-Codex",
       "repository": "wkj2333666/Android-SSH-Codex",
       "repository_url": "https://github.com/wkj2333666/Android-SSH-Codex",
       "description": "Codex Desktop-style mobile UI that securely controls remote Codex over SSH on Android and OpenHarmony",
       "license": "MIT",
       "stars": 4,
-      "has_hap": true
-    },
-    {
-      "app_name": "Oplayer",
-      "repository": "yucen-z/Oplayer",
-      "repository_url": "https://github.com/yucen-z/Oplayer",
-      "description": "HarmonyOS 网盘视频播放器，内置 OpenList。A cloud drive video player for HarmonyOS with built-in OpenList.",
-      "license": "AGPL-3.0",
-      "stars": 1,
       "has_hap": true
     }
   ]
