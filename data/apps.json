@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T11:32:47+00:00",
-  "count": 46,
+  "generated_at": "2026-12-08T13:13:16+00:00",
+  "count": 45,
   "apps": [
     {
       "app_name": "couplet-daquan",
@@ -17,7 +17,7 @@
       "repository_url": "https://github.com/Chevey339/kelivo",
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "license": "AGPL-3.0",
-      "stars": 4920,
+      "stars": 4932,
       "has_hap": true
     },
     {
@@ -35,16 +35,7 @@
       "repository_url": "https://github.com/GoodNima/Pokemon_SA_for_HarmonyOS",
       "description": "鸿蒙原生移植版宝可梦SA，基于PC原版，本仓库仅发布hap安装包。",
       "license": "",
-      "stars": 9,
-      "has_hap": true
-    },
-    {
-      "app_name": "harmonyos",
-      "repository": "KettuAI/harmonyos",
-      "repository_url": "https://github.com/KettuAI/harmonyos",
-      "description": "Kettu for HarmonyOS (Community-Driven) — native ArkTS & ArkUI companion for Claude Code, Codex, OpenCode, and 40+ coding agents on your computers, end-to-end encrypted.",
-      "license": "AGPL-3.0",
-      "stars": 3,
+      "stars": 10,
       "has_hap": true
     },
     {
@@ -66,12 +57,30 @@
       "has_hap": true
     },
     {
-      "app_name": "class-tools-harmony",
-      "repository": "Link0Kong/class-tools-harmony",
-      "repository_url": "https://github.com/Link0Kong/class-tools-harmony",
-      "description": "班级工具站 · HarmonyOS 原生客户端：ArkTS + ArkUI（Stage 模型），零第三方运行依赖，覆盖 16 个班级工具",
+      "app_name": "ARCUS",
+      "repository": "LQME333/ARCUS",
+      "repository_url": "https://github.com/LQME333/ARCUS",
+      "description": "Arcus: archivos, chat y portapapeles entre Mac, Windows, Linux, Android, HarmonyOS y web en la misma Wi‑Fi. Compatible con LocalSend v2.",
+      "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "Bika-HarmonyOS",
+      "repository": "LoMoCatAp/Bika-HarmonyOS",
+      "repository_url": "https://github.com/LoMoCatAp/Bika-HarmonyOS",
+      "description": "鸿蒙原生哔咔客户端",
+      "license": "GPL-3.0",
+      "stars": 93,
+      "has_hap": true
+    },
+    {
+      "app_name": "hangyuantong",
+      "repository": "Marchematics/hangyuantong",
+      "repository_url": "https://github.com/Marchematics/hangyuantong",
+      "description": "航院通 · 郑航课表/考试/成绩/空闲教室/校园公告｜原作者 @hobson2233 的 MIT 开源项目，本仓库由 @Marchematics 代为发布，源码未做修改",
       "license": "MIT",
-      "stars": 1,
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -80,7 +89,7 @@
       "repository_url": "https://github.com/NaivG/bilimusic",
       "description": "基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器",
       "license": "AGPL-3.0",
-      "stars": 272,
+      "stars": 275,
       "has_hap": true
     },
     {
@@ -93,12 +102,21 @@
       "has_hap": true
     },
     {
+      "app_name": "luojing",
+      "repository": "SeaportcyStudios/luojing",
+      "repository_url": "https://github.com/SeaportcyStudios/luojing",
+      "description": "罗经 Luojing — offline, auditable Chinese metaphysics. AGPL-3.0.",
+      "license": "AGPL-3.0",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
       "app_name": "desk-mate",
       "repository": "SupremacySakura/desk-mate",
       "repository_url": "https://github.com/SupremacySakura/desk-mate",
       "description": "桌伴副屏（DeskMate）：一根 USB-C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板/手机变成 macOS / Windows 的 120Hz 独立扩展副屏，支持多设备并接、四模式反向触控与有线音频路由。",
       "license": "NOASSERTION",
-      "stars": 52,
+      "stars": 60,
       "has_hap": true
     },
     {
@@ -116,7 +134,7 @@
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 83,
+      "stars": 84,
       "has_hap": true
     },
     {
@@ -129,30 +147,12 @@
       "has_hap": true
     },
     {
-      "app_name": "blender-harmonyos",
-      "repository": "chenchen-008/blender-harmonyos",
-      "repository_url": "https://github.com/chenchen-008/blender-harmonyos",
-      "description": "Blender 4.5.16 LTS on HarmonyOS — HAP shell, DSHM plugin, OHOS patches, headless worker PoC",
-      "license": "NOASSERTION",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
       "app_name": "AnyShortHM",
       "repository": "ches2010/AnyShortHM",
       "repository_url": "https://github.com/ches2010/AnyShortHM",
       "description": "AnyShort (anyshort.net) ported to HarmonyOS - ArkUI native rewrite with GitHub Actions HAP build",
       "license": "",
       "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "pure_live_ohos",
-      "repository": "docomola/pure_live_ohos",
-      "repository_url": "https://github.com/docomola/pure_live_ohos",
-      "description": "纯粹直播 Pure Live 的 HarmonyOS NEXT 鸿蒙原生移植版 (AGPL-3.0 fork of liuchuancong/pure_live)",
-      "license": "AGPL-3.0",
-      "stars": 7,
       "has_hap": true
     },
     {
@@ -192,30 +192,12 @@
       "has_hap": true
     },
     {
-      "app_name": "osmium-next",
-      "repository": "heing8848/osmium-next",
-      "repository_url": "https://github.com/heing8848/osmium-next",
-      "description": "4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR 极速文件传输、跨设备信息传递助手、秒级超级虚拟屏 · Windows / macOS(ARM+Intel) / iOS & iPad / Android / 鸿蒙 HarmonyOS NEXT · Free open-source UU远程/ToDesk/向日葵/Parsec/Moonlight/RustDesk/AnyDesk alternative",
+      "app_name": "d2r-mobile",
+      "repository": "jhaizhou-ops/d2r-mobile",
+      "repository_url": "https://github.com/jhaizhou-ops/d2r-mobile",
+      "description": "Open-source compatibility layer for Diablo II: Resurrected with the Reign of the Warlock expansion. Runs your own Switch copy natively on iPhone, iPad, Mac, Android and HarmonyOS — full touch controls, 60 fps, new endgame modes. Bring your own game files. 开源的《暗黑破坏神 II：狱火重生》术士君临 iOS / macOS / 安卓 / 鸿蒙兼容层",
       "license": "MIT",
-      "stars": 1,
-      "has_hap": true
-    },
-    {
-      "app_name": "balabala",
-      "repository": "hyfdracula/balabala",
-      "repository_url": "https://github.com/hyfdracula/balabala",
-      "description": "BalaBala — 100% 鸿蒙原生 (HarmonyOS NEXT API 26 / ArkTS) 开源 B 站第三方客户端，液态玻璃材质 + 物理弹簧动效，GPL-3.0",
-      "license": "GPL-3.0",
-      "stars": 8,
-      "has_hap": true
-    },
-    {
-      "app_name": "reddy",
-      "repository": "hyjprprr/reddy",
-      "repository_url": "https://github.com/hyjprprr/reddy",
-      "description": "Reddy 是一款基于 HarmonyOS NEXT / ArkTS 的 Redis 图形化客户端，面向手机、平板与 2in1 设备。应用把 Redis 的连接管理、键浏览、值编辑、命令控制台与服务器观测整合到一套自适应界面里，协议解析与数据路由均为自研实现，不依赖第三方 Redis 客户端库。",
-      "license": "Apache-2.0",
-      "stars": 1,
+      "stars": 5458,
       "has_hap": true
     },
     {
@@ -251,7 +233,7 @@
       "repository_url": "https://github.com/levinrinco/Clash-Mate-for-HarmonyOS",
       "description": "HarmonyOS 原生 Clash 客户端，基于 mihomo。IPv4/IPv6 双栈，支持桌面卡片、长时任务保活、实况窗、订阅与节点测速；Releases 提供未签名 HAP。",
       "license": "GPL-3.0",
-      "stars": 41,
+      "stars": 43,
       "has_hap": true
     },
     {
@@ -273,12 +255,21 @@
       "has_hap": true
     },
     {
+      "app_name": "safehouse-hap",
+      "repository": "llnode/safehouse-hap",
+      "repository_url": "https://github.com/llnode/safehouse-hap",
+      "description": "SafeHouse for HarmonyOS — Native password manager & 2FA authenticator (Unsigned HAP Releases)",
+      "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
       "app_name": "msime",
       "repository": "metasequoiaime/msime",
       "repository_url": "https://github.com/metasequoiaime/msime",
       "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
       "license": "GPL-3.0",
-      "stars": 1586,
+      "stars": 1598,
       "has_hap": true
     },
     {
@@ -287,7 +278,7 @@
       "repository_url": "https://github.com/muleos/BYKEY-release",
       "description": "BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。",
       "license": "",
-      "stars": 11,
+      "stars": 13,
       "has_hap": true
     },
     {
@@ -306,6 +297,24 @@
       "description": "📱 一个基于 HarmonyOS 平台的 Electron 应用程序包（HAP）项目模板，提供完整的工具链和示例代码，帮助开发者将 Electron 应用无缝移植到鸿蒙设备。支持悬浮窗、系统权限管理、多窗口协同等鸿蒙原生特性，内置调试工具和权限配置指南。",
       "license": "",
       "stars": 56,
+      "has_hap": true
+    },
+    {
+      "app_name": "Paws",
+      "repository": "richerfu/Paws",
+      "repository_url": "https://github.com/richerfu/Paws",
+      "description": "A Clash/mihomo OpenHarmony client with a native ArkUI interface, powered by meow-rs and a Rust userspace TUN stack.",
+      "license": "NOASSERTION",
+      "stars": 35,
+      "has_hap": true
+    },
+    {
+      "app_name": "crossdesk-harmony-builder",
+      "repository": "seabodylibra/crossdesk-harmony-builder",
+      "repository_url": "https://github.com/seabodylibra/crossdesk-harmony-builder",
+      "description": "Automated HarmonyOS mobile/tablet unsigned HAP builder tracking upstream kunkundi/crossdesk releases",
+      "license": "",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -336,24 +345,6 @@
       "has_hap": true
     },
     {
-      "app_name": "rustdesk-hmos",
-      "repository": "shaliuxin/rustdesk-hmos",
-      "repository_url": "https://github.com/shaliuxin/rustdesk-hmos",
-      "description": "RustDesk (open-source remote desktop) ported to HarmonyOS: ArkTS UI + C++ N-API + Rust core, master + host, dual-ABI .hap.",
-      "license": "AGPL-3.0",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "solidcraft-hmos",
-      "repository": "shaliuxin/solidcraft-hmos",
-      "repository_url": "https://github.com/shaliuxin/solidcraft-hmos",
-      "description": "SolidCraft (Rust + egui CAD kernel) ported to HarmonyOS: DevEco project, ArkTS + C++ N-API bridge + Rust adaptation layer, wgpu GLES, dual-ABI .hap.",
-      "license": "NOASSERTION",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
       "app_name": "wordcraft-hmos",
       "repository": "shaliuxin/wordcraft-hmos",
       "repository_url": "https://github.com/shaliuxin/wordcraft-hmos",
@@ -377,7 +368,7 @@
       "repository_url": "https://github.com/shpirt/proxypane",
       "description": "HarmonyOS proxy client (sing-box first, then the Clash family)",
       "license": "GPL-3.0",
-      "stars": 0,
+      "stars": 1,
       "has_hap": true
     },
     {
@@ -408,12 +399,12 @@
       "has_hap": true
     },
     {
-      "app_name": "TunBox",
-      "repository": "xiaoli8571/TunBox",
-      "repository_url": "https://github.com/xiaoli8571/TunBox",
-      "description": "TunBox 的 HarmonyOS NEXT 客户端：基于 mihomo 内核的原生代理工具，支持订阅、应用/网站分流、规则与节点测速。",
-      "license": "",
-      "stars": 134,
+      "app_name": "cindy-harmony-builds",
+      "repository": "yqt5420/cindy-harmony-builds",
+      "repository_url": "https://github.com/yqt5420/cindy-harmony-builds",
+      "description": "Unsigned HarmonyOS NEXT (CN) HAP builds from makecindy/cindy PR #14424 for personal testing & self-signing.",
+      "license": "Apache-2.0",
+      "stars": 0,
       "has_hap": true
     }
   ]
