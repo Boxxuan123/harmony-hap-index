@@ -7,44 +7,44 @@
 - 数据来源：公开 GitHub 仓库及其 Release assets
 
 <!-- APPS:START -->
-最近更新：`2026-12-09T14:52:41+00:00`，共发现 **46** 个包含 HAP 的仓库。
+最近更新：`2026-12-10T16:53:13+00:00`，共发现 **46** 个包含 HAP 的仓库。
 
 | 仓库 | 描述 | Stars | 许可证 |
 |---|---|---:|---|
 | [180lisilence/couplet-daquan](https://github.com/180lisilence/couplet-daquan) | 门联大全 HarmonyOS HAP | 0 | - |
-| [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | A Flutter LLM Chat Client. Support Mobile & Desktop. | 4949 | AGPL-3.0 |
+| [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | A Flutter LLM Chat Client. Support Mobile & Desktop. | 4961 | AGPL-3.0 |
 | [DSHwithdsh/PanoVivid-Releases](https://github.com/DSHwithdsh/PanoVivid-Releases) | 幻瞳界域 · HarmonyOS 全景与 HDR 视频播放器 · HAP 下载与版本更新日志 | 1 | - |
 | [GoodNima/Pokemon_SA_for_HarmonyOS](https://github.com/GoodNima/Pokemon_SA_for_HarmonyOS) | 鸿蒙原生移植版宝可梦SA，基于PC原版，本仓库仅发布hap安装包。 | 10 | - |
-| [KettuAI/harmonyos](https://github.com/KettuAI/harmonyos) | Kettu for HarmonyOS (Community-Driven) — native ArkTS & ArkUI companion for Claude Code, Codex, OpenCode, and 40+ coding agents on your computers, end-to-end encrypted. | 3 | AGPL-3.0 |
 | [Kicklice/zhifan](https://github.com/Kicklice/zhifan) | Zhifan - AI exam mistake notebook (unsigned HAP release) | 2 | - |
 | [LMV475/hap-installer](https://github.com/LMV475/hap-installer) | 在手机上为鸿蒙应用签名、安装与管理调试证书，无需 PC。 | 30 | Apache-2.0 |
-| [Leggerezza/Huawei-Watch-Files](https://github.com/Leggerezza/Huawei-Watch-Files) | Nothing's here 'cause I have finished nothing. See you later. BTW I'm an idiot on naming. Now here come some items | 0 | GPL-3.0 |
-| [Mitsuhao/HydrogenReader](https://github.com/Mitsuhao/HydrogenReader) | 氢阅读 · 面向 HarmonyOS 的开源阅读应用 | 0 | GPL-3.0 |
-| [NaivG/bilimusic](https://github.com/NaivG/bilimusic) | 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器 | 274 | AGPL-3.0 |
+| [Link0Kong/class-tools-harmony](https://github.com/Link0Kong/class-tools-harmony) | 班级工具站 · HarmonyOS 原生客户端：ArkTS + ArkUI（Stage 模型），零第三方运行依赖，覆盖 16 个班级工具 | 1 | MIT |
+| [NaivG/bilimusic](https://github.com/NaivG/bilimusic) | 基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器 | 276 | AGPL-3.0 |
 | [Positive2007/KaihongFileManager](https://github.com/Positive2007/KaihongFileManager) | KaihongOS (OpenHarmony) x86 本地文件管理器 - ArkTS 纯本地应用，含签名 HAP | 0 | MIT |
-| [SupremacySakura/desk-mate](https://github.com/SupremacySakura/desk-mate) | 桌伴副屏（DeskMate）：一根 USB-C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板/手机变成 macOS / Windows 的 120Hz 独立扩展副屏，支持多设备并接、四模式反向触控与有线音频路由。 | 62 | NOASSERTION |
+| [SupremacySakura/desk-mate](https://github.com/SupremacySakura/desk-mate) | 桌伴副屏（DeskMate）：一根 USB-C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板/手机变成 macOS / Windows 的 120Hz 独立扩展副屏，支持多设备并接、四模式反向触控与有线音频路由。 | 63 | NOASSERTION |
 | [THUDou/Deepin-HarmonyOS-Bridge](https://github.com/THUDou/Deepin-HarmonyOS-Bridge) | DHB alpha source: C++ core + HarmonyOS HAP + docs. Gate A/B and HAP runtime not verified; see UPLOAD-STATUS.md. | 24 | Apache-2.0 |
-| [Torry2022/turbo-ai-lab-harmonyos](https://github.com/Torry2022/turbo-ai-lab-harmonyos) | Run and manage compatible MNN models on HarmonyOS NEXT, with local inference APIs and the Turbo CLI. | 1 | Apache-2.0 |
-| [VOD-Studio/ArkClash](https://github.com/VOD-Studio/ArkClash) | 原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash | 86 | GPL-3.0 |
+| [VOD-Studio/ArkClash](https://github.com/VOD-Studio/ArkClash) | 原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash | 88 | GPL-3.0 |
 | [awaLiny2333/LinysBrowser_NEXT](https://github.com/awaLiny2333/LinysBrowser_NEXT) | A basic browser on HarmonyOS NEXT! | 293 | MIT |
 | [ches2010/AnyShortHM](https://github.com/ches2010/AnyShortHM) | AnyShort (anyshort.net) ported to HarmonyOS - ArkUI native rewrite with GitHub Actions HAP build | 0 | - |
-| [docomola/pure_live_ohos](https://github.com/docomola/pure_live_ohos) | 纯粹直播 Pure Live 的 HarmonyOS NEXT 鸿蒙原生移植版 (AGPL-3.0 fork of liuchuancong/pure_live) | 7 | AGPL-3.0 |
-| [dogmicats/Amane-Harmony](https://github.com/dogmicats/Amane-Harmony) | HarmonyOS NEXT 原生 Amane 媒体库客户端：高级筛选、随机抽卡、自动补字幕、自然语言搜索、剧情小说、视觉画廊、演员追更与 mpv 硬解播放。 | 6 | MIT |
+| [dogmicats/Amane-Harmony](https://github.com/dogmicats/Amane-Harmony) | HarmonyOS NEXT 原生 Amane 媒体库客户端：高级筛选、随机抽卡、自动补字幕、自然语言搜索、剧情小说、视觉画廊、演员追更与 mpv 硬解播放。 | 7 | MIT |
 | [end-web/Bettbox-HarmonyOS](https://github.com/end-web/Bettbox-HarmonyOS) | Bettbox HarmonyOS port with ARM64 HAP releases | 1 | GPL-3.0 |
 | [fe-spark/EcoHub-for-OHOS](https://github.com/fe-spark/EcoHub-for-OHOS) | EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源 | 34 | NOASSERTION |
-| [harmony-on-android/HOA](https://github.com/harmony-on-android/HOA) | Run OpenHarmony hap on Android | 839 | - |
+| [harmony-on-android/HOA](https://github.com/harmony-on-android/HOA) | Run OpenHarmony hap on Android | 841 | - |
 | [hashiqi12138/nxohos](https://github.com/hashiqi12138/nxohos) | Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline). | 7 | NOASSERTION |
 | [heing8848/osmium-next](https://github.com/heing8848/osmium-next) | 4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR 极速文件传输、跨设备信息传递助手、秒级超级虚拟屏 · Windows / macOS(ARM+Intel) / iOS & iPad / Android / 鸿蒙 HarmonyOS NEXT · Free open-source UU远程/ToDesk/向日葵/Parsec/Moonlight/RustDesk/AnyDesk alternative | 3 | MIT |
+| [hyfdracula/balabala](https://github.com/hyfdracula/balabala) | BalaBala — 100% 鸿蒙原生 (HarmonyOS NEXT API 26 / ArkTS) 开源 B 站第三方客户端，液态玻璃材质 + 物理弹簧动效，GPL-3.0 | 11 | GPL-3.0 |
 | [kdada/crystal-wastes](https://github.com/kdada/crystal-wastes) | 晶石荒原 · Crystal Wastes — Godot C# 3D camp-defense game with OpenHarmony HAP export | 0 | - |
 | [kdada/mario-csharp](https://github.com/kdada/mario-csharp) | Super Mario Bros. study remake in Godot C#, with 32 stages and unsigned OpenHarmony HAP builds | 0 | - |
 | [ks-lm-kf/harmony-kslmkf-karing-hap](https://github.com/ks-lm-kf/harmony-kslmkf-karing-hap) | HarmonyOS HAP beta release for Karing/sing-box based build | 92 | - |
 | [levinrinco/Clash-Mate-for-HarmonyOS](https://github.com/levinrinco/Clash-Mate-for-HarmonyOS) | HarmonyOS 原生 Clash 客户端，基于 mihomo。IPv4/IPv6 双栈，支持桌面卡片、长时任务保活、实况窗、订阅与节点测速；Releases 提供未签名 HAP。 | 44 | GPL-3.0 |
+| [llnode/Qly-Mail](https://github.com/llnode/Qly-Mail) | Qly 巧理 · 原生 HarmonyOS AI 邮件客户端 · 未签名 HAP 发布仓库 | 6 | - |
 | [llnode/hmos-qwitter](https://github.com/llnode/hmos-qwitter) | Qwitter for HarmonyOS — HAP releases | 29 | MIT |
-| [llnode/qilo-hap](https://github.com/llnode/qilo-hap) | Qilo for HarmonyOS NEXT — Unsigned HAP Releases | 0 | - |
+| [llnode/qilo-hap](https://github.com/llnode/qilo-hap) | Qilo for HarmonyOS NEXT — Unsigned HAP Releases | 1 | - |
 | [llnode/safehouse-hap](https://github.com/llnode/safehouse-hap) | SafeHouse for HarmonyOS — Native password manager & 2FA authenticator (Unsigned HAP Releases) | 0 | - |
-| [muleos/BYKEY-release](https://github.com/muleos/BYKEY-release) | BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。 | 13 | - |
+| [mengyuefeitian/opendisplay-harmony](https://github.com/mengyuefeitian/opendisplay-harmony) | HarmonyOS NEXT receiver for OpenDisplay — pv3 protocol over Wi-Fi (GPL-3.0) | 0 | GPL-3.0 |
+| [muleos/BYKEY-release](https://github.com/muleos/BYKEY-release) | BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。 | 14 | - |
 | [ohosvscode/harmony-next-pipeline](https://github.com/ohosvscode/harmony-next-pipeline) | 🤖 harmony-next-pipeline 是一个用于自动化构建、测试和部署 HarmonyOS 应用程序的 CI/CD pipeline。通过该 pipeline，开发者能够在每次提交代码时，自动执行构建、签名和发布的流程，极大简化了应用程序的开发和发布过程。该项目利用 GitHub Actions 实现了集成自动化，包括依赖项管理、应用程序构建、证书签名和将最终构建的 .hap 文件上传至 GitHub Releases，确保了构建和部署的高效和一致性。 | 15 | MIT |
 | [ohosvscode/ohos_electron_hap](https://github.com/ohosvscode/ohos_electron_hap) | 📱 一个基于 HarmonyOS 平台的 Electron 应用程序包（HAP）项目模板，提供完整的工具链和示例代码，帮助开发者将 Electron 应用无缝移植到鸿蒙设备。支持悬浮窗、系统权限管理、多窗口协同等鸿蒙原生特性，内置调试工具和权限配置指南。 | 56 | - |
+| [real-LEONEAST/OopzHM](https://github.com/real-LEONEAST/OopzHM) | 个人开发的 Oopz 鸿蒙原生客户端，面向手机、平板和鸿蒙电脑，支持域与频道浏览、文字聊天和实时语音。 | 2 | - |
 | [seabodylibra/crossdesk-harmony-builder](https://github.com/seabodylibra/crossdesk-harmony-builder) | Automated HarmonyOS mobile/tablet unsigned HAP builder tracking upstream kunkundi/crossdesk releases | 0 | - |
 | [shaliuxin/gridcraft-hmos](https://github.com/shaliuxin/gridcraft-hmos) | GridCraft (Rust + egui spreadsheet) ported to HarmonyOS: ArkTS + C++ N-API + Rust, wgpu GLES, dual-ABI .hap. | 0 | Apache-2.0 |
 | [shaliuxin/lightcraft-hmos](https://github.com/shaliuxin/lightcraft-hmos) | LightCraft (Rust + egui non-destructive photo/RAW developer) ported to HarmonyOS: full 简体中文 UI with system-language auto-detection, dual-ABI (arm64-v8a + x86_64) HAP. | 0 | - |
@@ -55,7 +55,7 @@
 | [shpirt/proxypane](https://github.com/shpirt/proxypane) | HarmonyOS proxy client (sing-box first, then the Clash family) | 1 | GPL-3.0 |
 | [snoworwind/pocket-harness-ohos](https://github.com/snoworwind/pocket-harness-ohos) | DeepSeek Harness 的 HarmonyOS 原生版：官方 Web GUI + IEC 原生执行核 + libvterm 终端 | 3 | MIT |
 | [tianmeng-xiu/Breeze-ohos](https://github.com/tianmeng-xiu/Breeze-ohos) | HarmonyOS / OpenHarmony 原生漫画阅读器：ArkTS 应用 + Rust 编写的 QuickJS 插件引擎，移植自 Flutter 版 Breeze。 | 1 | GPL-3.0 |
-| [wtronfi/FreshRSS-Harmony](https://github.com/wtronfi/FreshRSS-Harmony) | 基于 HarmonyOS 的 FreshRSS 原生客户端，面向自托管用户打造的 RSS 阅读体验。 | 2 | - |
+| [xiao-hans/DengYing](https://github.com/xiao-hans/DengYing) | 灯影 DengYing：无广告、无账号、无埋点的本地影视播放器。Kotlin Multiplatform + Compose Multiplatform 一套代码覆盖 Android / iOS / HarmonyOS 三端。A local video player built on Kotlin Multiplatform + Compose Multiplatform — one codebase across Android, iOS and HarmonyOS. | 0 | - |
 | [yqt5420/cindy-harmony-builds](https://github.com/yqt5420/cindy-harmony-builds) | Unsigned HarmonyOS NEXT (CN) HAP builds from makecindy/cindy PR #14424 for personal testing & self-signing. | 0 | Apache-2.0 |
 <!-- APPS:END -->
 
