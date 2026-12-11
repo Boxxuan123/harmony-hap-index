@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T16:51:55+00:00",
-  "count": 46,
+  "generated_at": "2026-12-11T18:10:26+00:00",
+  "count": 50,
   "apps": [
     {
       "app_name": "couplet-daquan",
@@ -17,7 +17,7 @@
       "repository_url": "https://github.com/Chevey339/kelivo",
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "license": "AGPL-3.0",
-      "stars": 4961,
+      "stars": 4974,
       "has_hap": true
     },
     {
@@ -30,12 +30,39 @@
       "has_hap": true
     },
     {
+      "app_name": "Tangyuan-Audiobook",
+      "repository": "Gentleman-Yuan/Tangyuan-Audiobook",
+      "repository_url": "https://github.com/Gentleman-Yuan/Tangyuan-Audiobook",
+      "description": "鸿蒙有声书客户端 · 仅分发安装包与更新日志，不含源码",
+      "license": "",
+      "stars": 2,
+      "has_hap": true
+    },
+    {
       "app_name": "Pokemon_SA_for_HarmonyOS",
       "repository": "GoodNima/Pokemon_SA_for_HarmonyOS",
       "repository_url": "https://github.com/GoodNima/Pokemon_SA_for_HarmonyOS",
       "description": "鸿蒙原生移植版宝可梦SA，基于PC原版，本仓库仅发布hap安装包。",
       "license": "",
       "stars": 10,
+      "has_hap": true
+    },
+    {
+      "app_name": "KgdDesk",
+      "repository": "KGDJudy/KgdDesk",
+      "repository_url": "https://github.com/KGDJudy/KgdDesk",
+      "description": "KgdDesk 远程控制软件 · 自用远程桌面套件：鸿蒙手机/平板客户端 + Windows 被控端 + 鸿蒙 PC 被控端",
+      "license": "",
+      "stars": 3,
+      "has_hap": true
+    },
+    {
+      "app_name": "harmonyos",
+      "repository": "KettuAI/harmonyos",
+      "repository_url": "https://github.com/KettuAI/harmonyos",
+      "description": "Kettu for HarmonyOS (Community-Driven) — native ArkTS & ArkUI companion for Claude Code, Codex, OpenCode, and 40+ coding agents on your computers, end-to-end encrypted.",
+      "license": "AGPL-3.0",
+      "stars": 4,
       "has_hap": true
     },
     {
@@ -57,21 +84,12 @@
       "has_hap": true
     },
     {
-      "app_name": "class-tools-harmony",
-      "repository": "Link0Kong/class-tools-harmony",
-      "repository_url": "https://github.com/Link0Kong/class-tools-harmony",
-      "description": "班级工具站 · HarmonyOS 原生客户端：ArkTS + ArkUI（Stage 模型），零第三方运行依赖，覆盖 16 个班级工具",
-      "license": "MIT",
-      "stars": 1,
-      "has_hap": true
-    },
-    {
       "app_name": "bilimusic",
       "repository": "NaivG/bilimusic",
       "repository_url": "https://github.com/NaivG/bilimusic",
       "description": "基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器",
       "license": "AGPL-3.0",
-      "stars": 276,
+      "stars": 275,
       "has_hap": true
     },
     {
@@ -107,7 +125,16 @@
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 88,
+      "stars": 98,
+      "has_hap": true
+    },
+    {
+      "app_name": "LxMine",
+      "repository": "YuriLin1028/LxMine",
+      "repository_url": "https://github.com/YuriLin1028/LxMine",
+      "description": "LxMine：融合 LX Music 音源与 Mineradio 沉浸视觉的跨端音乐播放器（Windows / HarmonyOS）",
+      "license": "GPL-3.0",
+      "stars": 52,
       "has_hap": true
     },
     {
@@ -120,12 +147,21 @@
       "has_hap": true
     },
     {
-      "app_name": "AnyShortHM",
-      "repository": "ches2010/AnyShortHM",
-      "repository_url": "https://github.com/ches2010/AnyShortHM",
-      "description": "AnyShort (anyshort.net) ported to HarmonyOS - ArkUI native rewrite with GitHub Actions HAP build",
-      "license": "",
-      "stars": 0,
+      "app_name": "PiliNara",
+      "repository": "dev4harmony/PiliNara",
+      "repository_url": "https://github.com/dev4harmony/PiliNara",
+      "description": "PiliNara ported to HarmonyOS (ohos-Flutter). PiliPlus-based ohos platform layer merged into the PiliNara product codebase.",
+      "license": "GPL-3.0",
+      "stars": 95,
+      "has_hap": true
+    },
+    {
+      "app_name": "pure_live_ohos",
+      "repository": "docomola/pure_live_ohos",
+      "repository_url": "https://github.com/docomola/pure_live_ohos",
+      "description": "纯粹直播 Pure Live 的 HarmonyOS NEXT 鸿蒙原生移植版 (AGPL-3.0 fork of liuchuancong/pure_live)",
+      "license": "AGPL-3.0",
+      "stars": 7,
       "has_hap": true
     },
     {
@@ -134,7 +170,7 @@
       "repository_url": "https://github.com/dogmicats/Amane-Harmony",
       "description": "HarmonyOS NEXT 原生 Amane 媒体库客户端：高级筛选、随机抽卡、自动补字幕、自然语言搜索、剧情小说、视觉画廊、演员追更与 mpv 硬解播放。",
       "license": "MIT",
-      "stars": 7,
+      "stars": 8,
       "has_hap": true
     },
     {
@@ -152,7 +188,7 @@
       "repository_url": "https://github.com/fe-spark/EcoHub-for-OHOS",
       "description": "EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源",
       "license": "NOASSERTION",
-      "stars": 34,
+      "stars": 35,
       "has_hap": true
     },
     {
@@ -161,7 +197,7 @@
       "repository_url": "https://github.com/harmony-on-android/HOA",
       "description": "Run OpenHarmony hap on Android",
       "license": "",
-      "stars": 841,
+      "stars": 842,
       "has_hap": true
     },
     {
@@ -179,7 +215,7 @@
       "repository_url": "https://github.com/heing8848/osmium-next",
       "description": "4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR 极速文件传输、跨设备信息传递助手、秒级超级虚拟屏 · Windows / macOS(ARM+Intel) / iOS & iPad / Android / 鸿蒙 HarmonyOS NEXT · Free open-source UU远程/ToDesk/向日葵/Parsec/Moonlight/RustDesk/AnyDesk alternative",
       "license": "MIT",
-      "stars": 3,
+      "stars": 4,
       "has_hap": true
     },
     {
@@ -278,7 +314,7 @@
       "repository_url": "https://github.com/muleos/BYKEY-release",
       "description": "BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。",
       "license": "",
-      "stars": 14,
+      "stars": 16,
       "has_hap": true
     },
     {
@@ -297,15 +333,6 @@
       "description": "📱 一个基于 HarmonyOS 平台的 Electron 应用程序包（HAP）项目模板，提供完整的工具链和示例代码，帮助开发者将 Electron 应用无缝移植到鸿蒙设备。支持悬浮窗、系统权限管理、多窗口协同等鸿蒙原生特性，内置调试工具和权限配置指南。",
       "license": "",
       "stars": 56,
-      "has_hap": true
-    },
-    {
-      "app_name": "OopzHM",
-      "repository": "real-LEONEAST/OopzHM",
-      "repository_url": "https://github.com/real-LEONEAST/OopzHM",
-      "description": "个人开发的 Oopz 鸿蒙原生客户端，面向手机、平板和鸿蒙电脑，支持域与频道浏览、文字聊天和实时语音。",
-      "license": "",
-      "stars": 2,
       "has_hap": true
     },
     {
@@ -331,6 +358,15 @@
       "repository": "shaliuxin/lightcraft-hmos",
       "repository_url": "https://github.com/shaliuxin/lightcraft-hmos",
       "description": "LightCraft (Rust + egui non-destructive photo/RAW developer) ported to HarmonyOS: full 简体中文 UI with system-language auto-detection, dual-ABI (arm64-v8a + x86_64) HAP.",
+      "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "notecraft-hmos",
+      "repository": "shaliuxin/notecraft-hmos",
+      "repository_url": "https://github.com/shaliuxin/notecraft-hmos",
+      "description": "NoteCraft v0.0.32 (Rust + egui 0.37 note app, OneNote clean-room) ported to HarmonyOS: ArkTS + C++ N-API bridge + Rust staticlib, wgpu GLES, dual-ABI .hap.",
       "license": "",
       "stars": 0,
       "has_hap": true
@@ -399,11 +435,11 @@
       "has_hap": true
     },
     {
-      "app_name": "DengYing",
-      "repository": "xiao-hans/DengYing",
-      "repository_url": "https://github.com/xiao-hans/DengYing",
-      "description": "灯影 DengYing：无广告、无账号、无埋点的本地影视播放器。Kotlin Multiplatform + Compose Multiplatform 一套代码覆盖 Android / iOS / HarmonyOS 三端。A local video player built on Kotlin Multiplatform + Compose Multiplatform — one codebase across Android, iOS and HarmonyOS.",
-      "license": "",
+      "app_name": "immich-mesh-sync",
+      "repository": "yingchao6622/immich-mesh-sync",
+      "repository_url": "https://github.com/yingchao6622/immich-mesh-sync",
+      "description": "Cross-platform (Android / HarmonyOS 5·6·7 / iOS) full-mirror photo & Live Photo sync system for 100k+ assets built on Immich | 基于 Immich 的跨平台（安卓/纯血鸿蒙/iOS）10万+全量镜像与实况相册同步系统",
+      "license": "AGPL-3.0",
       "stars": 0,
       "has_hap": true
     },
