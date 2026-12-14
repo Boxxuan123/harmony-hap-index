@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T15:58:32+00:00",
-  "count": 46,
+  "generated_at": "2026-12-14T17:24:46+00:00",
+  "count": 41,
   "apps": [
     {
       "app_name": "couplet-daquan",
@@ -17,7 +17,7 @@
       "repository_url": "https://github.com/Chevey339/kelivo",
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "license": "AGPL-3.0",
-      "stars": 4996,
+      "stars": 5012,
       "has_hap": true
     },
     {
@@ -35,25 +35,7 @@
       "repository_url": "https://github.com/GoodNima/Pokemon_SA_for_HarmonyOS",
       "description": "鸿蒙原生移植版宝可梦SA，基于PC原版，本仓库仅发布hap安装包。",
       "license": "",
-      "stars": 10,
-      "has_hap": true
-    },
-    {
-      "app_name": "harmonyos",
-      "repository": "KettuAI/harmonyos",
-      "repository_url": "https://github.com/KettuAI/harmonyos",
-      "description": "Kettu for HarmonyOS (Community-Driven) — native ArkTS & ArkUI companion for Claude Code, Codex, OpenCode, and 40+ coding agents on your computers, end-to-end encrypted.",
-      "license": "AGPL-3.0",
-      "stars": 5,
-      "has_hap": true
-    },
-    {
-      "app_name": "zhifan",
-      "repository": "Kicklice/zhifan",
-      "repository_url": "https://github.com/Kicklice/zhifan",
-      "description": "Zhifan - AI exam mistake notebook (unsigned HAP release)",
-      "license": "",
-      "stars": 2,
+      "stars": 11,
       "has_hap": true
     },
     {
@@ -75,6 +57,15 @@
       "has_hap": true
     },
     {
+      "app_name": "bilimusic",
+      "repository": "NaivG/bilimusic",
+      "repository_url": "https://github.com/NaivG/bilimusic",
+      "description": "基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器",
+      "license": "AGPL-3.0",
+      "stars": 288,
+      "has_hap": true
+    },
+    {
       "app_name": "KaihongFileManager",
       "repository": "Positive2007/KaihongFileManager",
       "repository_url": "https://github.com/Positive2007/KaihongFileManager",
@@ -89,7 +80,7 @@
       "repository_url": "https://github.com/SupremacySakura/desk-mate",
       "description": "桌伴副屏（DeskMate）：一根 USB-C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板/手机变成 macOS / Windows 的 120Hz 独立扩展副屏，支持多设备并接、四模式反向触控与有线音频路由。",
       "license": "NOASSERTION",
-      "stars": 68,
+      "stars": 69,
       "has_hap": true
     },
     {
@@ -102,30 +93,12 @@
       "has_hap": true
     },
     {
-      "app_name": "turbo-ai-lab-harmonyos",
-      "repository": "Torry2022/turbo-ai-lab-harmonyos",
-      "repository_url": "https://github.com/Torry2022/turbo-ai-lab-harmonyos",
-      "description": "Run and manage compatible MNN models on HarmonyOS NEXT, with local inference APIs and the Turbo CLI.",
-      "license": "Apache-2.0",
-      "stars": 1,
-      "has_hap": true
-    },
-    {
       "app_name": "ArkClash",
       "repository": "VOD-Studio/ArkClash",
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 108,
-      "has_hap": true
-    },
-    {
-      "app_name": "LinysBrowser_NEXT",
-      "repository": "awaLiny2333/LinysBrowser_NEXT",
-      "repository_url": "https://github.com/awaLiny2333/LinysBrowser_NEXT",
-      "description": "A basic browser on HarmonyOS NEXT!",
-      "license": "MIT",
-      "stars": 294,
+      "stars": 122,
       "has_hap": true
     },
     {
@@ -138,12 +111,12 @@
       "has_hap": true
     },
     {
-      "app_name": "PiliNara",
-      "repository": "dev4harmony/PiliNara",
-      "repository_url": "https://github.com/dev4harmony/PiliNara",
-      "description": "PiliNara ported to HarmonyOS (ohos-Flutter). PiliPlus-based ohos platform layer merged into the PiliNara product codebase.",
-      "license": "GPL-3.0",
-      "stars": 97,
+      "app_name": "Hunciv",
+      "repository": "cocolinfff/Hunciv",
+      "repository_url": "https://github.com/cocolinfff/Hunciv",
+      "description": "Unciv for HarmonyOS PC (2in1) and Tablet — libGDX SDL3 backend, ArkTS host app, and unsigned HAP releases",
+      "license": "GPL-2.0",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -188,25 +161,25 @@
       "repository_url": "https://github.com/hashiqi12138/nxohos",
       "description": "Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline).",
       "license": "NOASSERTION",
+      "stars": 9,
+      "has_hap": true
+    },
+    {
+      "app_name": "osmium-next",
+      "repository": "heing8848/osmium-next",
+      "repository_url": "https://github.com/heing8848/osmium-next",
+      "description": "4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR 极速文件传输、跨设备信息传递助手、秒级超级虚拟屏 · Windows / macOS(ARM+Intel) / iOS & iPad / Android / 鸿蒙 HarmonyOS NEXT · Free open-source UU远程/ToDesk/向日葵/Parsec/Moonlight/RustDesk/AnyDesk alternative",
+      "license": "MIT",
       "stars": 8,
       "has_hap": true
     },
     {
-      "app_name": "TravelerNote",
-      "repository": "having5548/TravelerNote",
-      "repository_url": "https://github.com/having5548/TravelerNote",
-      "description": "一个安卓/鸿蒙的旅行者便携工具",
+      "app_name": "HarmonyOS-sing-box",
+      "repository": "huixiao666/HarmonyOS-sing-box",
+      "repository_url": "https://github.com/huixiao666/HarmonyOS-sing-box",
+      "description": "sing-box for HarmonyOS: VpnExtensionAbility + Go core (unofficial)",
       "license": "GPL-3.0",
-      "stars": 1,
-      "has_hap": true
-    },
-    {
-      "app_name": "legado-with-md3-harmonyos",
-      "repository": "hbxs0571/legado-with-md3-harmonyos",
-      "repository_url": "https://github.com/hbxs0571/legado-with-md3-harmonyos",
-      "description": "Legado with MD3 for HarmonyOS",
-      "license": "GPL-3.0",
-      "stars": 8,
+      "stars": 3,
       "has_hap": true
     },
     {
@@ -273,21 +246,21 @@
       "has_hap": true
     },
     {
+      "app_name": "msime",
+      "repository": "metasequoiaime/msime",
+      "repository_url": "https://github.com/metasequoiaime/msime",
+      "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
+      "license": "GPL-3.0",
+      "stars": 1651,
+      "has_hap": true
+    },
+    {
       "app_name": "BYKEY-release",
       "repository": "muleos/BYKEY-release",
       "repository_url": "https://github.com/muleos/BYKEY-release",
       "description": "BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。",
       "license": "",
-      "stars": 18,
-      "has_hap": true
-    },
-    {
-      "app_name": "rove",
-      "repository": "noahlann/rove",
-      "repository_url": "https://github.com/noahlann/rove",
-      "description": "自托管的 CLI 移动工作台。在手机上接回电脑中的 Codex 会话，查看 Diff、回答提问、处理审批，连接 Claude Code 与 Grok 终端。",
-      "license": "MIT",
-      "stars": 2,
+      "stars": 19,
       "has_hap": true
     },
     {
@@ -314,15 +287,6 @@
       "repository_url": "https://github.com/seabodylibra/crossdesk-harmony-builder",
       "description": "Automated HarmonyOS mobile/tablet unsigned HAP builder tracking upstream kunkundi/crossdesk releases",
       "license": "",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "gridcraft-hmos",
-      "repository": "shaliuxin/gridcraft-hmos",
-      "repository_url": "https://github.com/shaliuxin/gridcraft-hmos",
-      "description": "GridCraft (Rust + egui spreadsheet) ported to HarmonyOS: ArkTS + C++ N-API + Rust, wgpu GLES, dual-ABI .hap.",
-      "license": "Apache-2.0",
       "stars": 0,
       "has_hap": true
     },
@@ -377,7 +341,7 @@
       "repository_url": "https://github.com/shpirt/proxypane",
       "description": "HarmonyOS proxy client (sing-box first, then the Clash family)",
       "license": "GPL-3.0",
-      "stars": 1,
+      "stars": 3,
       "has_hap": true
     },
     {
@@ -390,21 +354,12 @@
       "has_hap": true
     },
     {
-      "app_name": "DengYing",
-      "repository": "xiao-hans/DengYing",
-      "repository_url": "https://github.com/xiao-hans/DengYing",
-      "description": "灯影 DengYing：无广告、无账号、无埋点的本地影视播放器。Kotlin Multiplatform + Compose Multiplatform 一套代码覆盖 Android / iOS / HarmonyOS 三端。A local video player built on Kotlin Multiplatform + Compose Multiplatform — one codebase across Android, iOS and HarmonyOS.",
-      "license": "",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
       "app_name": "ClashBox-Enhanced",
       "repository": "ykandbl/ClashBox-Enhanced",
       "repository_url": "https://github.com/ykandbl/ClashBox-Enhanced",
       "description": "HarmonyOS NEXT ClashBox self-maintained enhanced branch with improved VPN stability, subscription compatibility, node testing, and unsigned HAP releases",
       "license": "",
-      "stars": 12,
+      "stars": 13,
       "has_hap": true
     },
     {
