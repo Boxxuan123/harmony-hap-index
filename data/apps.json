@@ -1,25 +1,7 @@
 {
-  "generated_at": "2026-12-18T08:14:19+00:00",
-  "count": 46,
+  "generated_at": "2026-12-19T07:54:38+00:00",
+  "count": 44,
   "apps": [
-    {
-      "app_name": "weavepath-harmonyos",
-      "repository": "BruceCheung666/weavepath-harmonyos",
-      "repository_url": "https://github.com/BruceCheung666/weavepath-harmonyos",
-      "description": "织径 WeavePath · 非官方 HarmonyOS 原生 Tailscale 客户端，支持 MagicDNS、子网路由、出口节点和 Taildrop。",
-      "license": "MIT",
-      "stars": 1,
-      "has_hap": true
-    },
-    {
-      "app_name": "kelivo",
-      "repository": "Chevey339/kelivo",
-      "repository_url": "https://github.com/Chevey339/kelivo",
-      "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-      "license": "AGPL-3.0",
-      "stars": 5049,
-      "has_hap": true
-    },
     {
       "app_name": "PanoVivid-Releases",
       "repository": "DSHwithdsh/PanoVivid-Releases",
@@ -44,7 +26,7 @@
       "repository_url": "https://github.com/NaivG/bilimusic",
       "description": "基于 Dart / TypeScript / Vela JS 的哔哩哔哩音乐播放器",
       "license": "AGPL-3.0",
-      "stars": 296,
+      "stars": 300,
       "has_hap": true
     },
     {
@@ -71,7 +53,16 @@
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 147,
+      "stars": 150,
+      "has_hap": true
+    },
+    {
+      "app_name": "LinysBrowser_NEXT",
+      "repository": "awaLiny2333/LinysBrowser_NEXT",
+      "repository_url": "https://github.com/awaLiny2333/LinysBrowser_NEXT",
+      "description": "A basic browser on HarmonyOS NEXT!",
+      "license": "MIT",
+      "stars": 295,
       "has_hap": true
     },
     {
@@ -125,43 +116,7 @@
       "repository_url": "https://github.com/fe-spark/EcoHub-for-OHOS",
       "description": "EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源",
       "license": "NOASSERTION",
-      "stars": 38,
-      "has_hap": true
-    },
-    {
-      "app_name": "dsh-desktop-ark",
-      "repository": "fellow99/dsh-desktop-ark",
-      "repository_url": "https://github.com/fellow99/dsh-desktop-ark",
-      "description": "The official DeepSeek Harness (DSH) Web UI, unmodified, running on HarmonyOS 2in1 / tablet inside the system ArkWeb — with the dsh Host on a real Node.js runtime embedded in the same process. No Electron, no bundled Chromium, no ArkUI rewrite of the Web UI.",
-      "license": "MIT",
-      "stars": 6,
-      "has_hap": true
-    },
-    {
-      "app_name": "dsh-desktop-hos",
-      "repository": "fellow99/dsh-desktop-hos",
-      "repository_url": "https://github.com/fellow99/dsh-desktop-hos",
-      "description": "Electron 37 on HarmonyOS / OpenHarmony — run DeepSeek Harness (DSH) as a native 2in1 / tablet app. 鸿蒙上的 AI Agent 工作台",
-      "license": "MIT",
-      "stars": 6,
-      "has_hap": true
-    },
-    {
-      "app_name": "pi-desktop-ark",
-      "repository": "fellow99/pi-desktop-ark",
-      "repository_url": "https://github.com/fellow99/pi-desktop-ark",
-      "description": "HarmonyOS Edition（HarmonyOS 版），进程内 Node.js 运行时（@fellow99/node-bridge）+ 端上 pi-web 服务 + ArkWeb 渲染前端；",
-      "license": "MIT",
-      "stars": 2,
-      "has_hap": true
-    },
-    {
-      "app_name": "pi-desktop-hos",
-      "repository": "fellow99/pi-desktop-hos",
-      "repository_url": "https://github.com/fellow99/pi-desktop-hos",
-      "description": "An Electron-based desktop wrapper for pi desktop agent on HarmonyOS or OpenHarmony",
-      "license": "MIT",
-      "stars": 1,
+      "stars": 39,
       "has_hap": true
     },
     {
@@ -170,16 +125,7 @@
       "repository_url": "https://github.com/harmony-on-android/HOA",
       "description": "Run OpenHarmony hap on Android",
       "license": "",
-      "stars": 845,
-      "has_hap": true
-    },
-    {
-      "app_name": "nxohos",
-      "repository": "hashiqi12138/nxohos",
-      "repository_url": "https://github.com/hashiqi12138/nxohos",
-      "description": "Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline).",
-      "license": "NOASSERTION",
-      "stars": 11,
+      "stars": 846,
       "has_hap": true
     },
     {
@@ -189,6 +135,15 @@
       "description": "HAP调测安装器 · HarmonyOS 本机安装、安装历史与到期前续签",
       "license": "NOASSERTION",
       "stars": 1,
+      "has_hap": true
+    },
+    {
+      "app_name": "ReadRss",
+      "repository": "junytang/ReadRss",
+      "repository_url": "https://github.com/junytang/ReadRss",
+      "description": "RSS reader for HarmonyOS",
+      "license": "GPL-3.0",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -224,7 +179,7 @@
       "repository_url": "https://github.com/levinrinco/Clash-Mate-for-HarmonyOS",
       "description": "HarmonyOS 原生 Clash 客户端，基于 mihomo。IPv4/IPv6 双栈，支持桌面卡片、长时任务保活、实况窗、订阅与节点测速；Releases 提供未签名 HAP。",
       "license": "GPL-3.0",
-      "stars": 49,
+      "stars": 50,
       "has_hap": true
     },
     {
@@ -278,7 +233,7 @@
       "repository_url": "https://github.com/llnode/tiktoq-hap",
       "description": "Tiktoq for HarmonyOS NEXT — official unsigned .hap release binaries (com.cex.tiktoq)",
       "license": "",
-      "stars": 2,
+      "stars": 3,
       "has_hap": true
     },
     {
@@ -287,7 +242,7 @@
       "repository_url": "https://github.com/metasequoiaime/msime",
       "description": "下一代跨平台水杉输入法（MSIME）：面向 Android、iOS、macOS、Linux、Windows 与 HarmonyOS 的多平台中文输入法，使用共享输入引擎与各平台原生宿主。",
       "license": "GPL-3.0",
-      "stars": 1666,
+      "stars": 1672,
       "has_hap": true
     },
     {
@@ -297,6 +252,15 @@
       "description": "BY KEY｜鸿蒙手机端比亚迪蓝牙数字钥匙 App（沿用官方手表钥匙授权通道）。只发安装包，仅提供 HAP。",
       "license": "",
       "stars": 21,
+      "has_hap": true
+    },
+    {
+      "app_name": "Harmonios",
+      "repository": "oboard/Harmonios",
+      "repository_url": "https://github.com/oboard/Harmonios",
+      "description": "Open an app. You're in iOS too.",
+      "license": "AGPL-3.0",
+      "stars": 20,
       "has_hap": true
     },
     {
@@ -315,6 +279,15 @@
       "description": "📱 一个基于 HarmonyOS 平台的 Electron 应用程序包（HAP）项目模板，提供完整的工具链和示例代码，帮助开发者将 Electron 应用无缝移植到鸿蒙设备。支持悬浮窗、系统权限管理、多窗口协同等鸿蒙原生特性，内置调试工具和权限配置指南。",
       "license": "",
       "stars": 56,
+      "has_hap": true
+    },
+    {
+      "app_name": "ylcs-kmp",
+      "repository": "rachel-ylcs/ylcs-kmp",
+      "repository_url": "https://github.com/rachel-ylcs/ylcs-kmp",
+      "description": "Kotlin Multiplatform跨平台框架☀ Rachel  Theme组件库 ☀ 官方示例银临茶舍APP",
+      "license": "MIT",
+      "stars": 32,
       "has_hap": true
     },
     {
@@ -390,12 +363,21 @@
       "has_hap": true
     },
     {
-      "app_name": "immich-mesh-sync",
-      "repository": "yingchao6622/immich-mesh-sync",
-      "repository_url": "https://github.com/yingchao6622/immich-mesh-sync",
-      "description": "Cross-platform (Android / HarmonyOS 5·6·7 / iOS) full-mirror photo & Live Photo sync system for 100k+ assets built on Immich | 基于 Immich 的跨平台（安卓/纯血鸿蒙/iOS）10万+全量镜像与实况相册同步系统",
-      "license": "AGPL-3.0",
-      "stars": 1,
+      "app_name": "carkey-harmony",
+      "repository": "w-async-owl/carkey-harmony",
+      "repository_url": "https://github.com/w-async-owl/carkey-harmony",
+      "description": "适用于比亚迪秦 Plus 老钥匙的 HarmonyOS 手机钥匙：BLE 无感解锁、车况与控车、ESP32 车机联动。当前仅包含 HarmonyOS 客户端，DK 与其他车型未验证。",
+      "license": "NOASSERTION",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "geopkfit-ci",
+      "repository": "wwlgter/geopkfit-ci",
+      "repository_url": "https://github.com/wwlgter/geopkfit-ci",
+      "description": "地理刷题 · 华为手表 Lite Wearable（FIT3/FIT4 方表、GT 圆表）离线题库 1500 题，自然+人文各半，答完即出解析、可错题回顾。装不上？把这个仓库丢给你的 AI 助手，它会照《安装指南》带你装好。",
+      "license": "",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -404,7 +386,7 @@
       "repository_url": "https://github.com/ykandbl/ClashBox-Enhanced",
       "description": "HarmonyOS NEXT ClashBox self-maintained enhanced branch with improved VPN stability, subscription compatibility, node testing, and unsigned HAP releases",
       "license": "",
-      "stars": 16,
+      "stars": 17,
       "has_hap": true
     },
     {
