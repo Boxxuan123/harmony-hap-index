@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-24T08:51:01+00:00",
-  "count": 56,
+  "generated_at": "2026-12-25T08:59:48+00:00",
+  "count": 59,
   "apps": [
+    {
+      "app_name": "XIAO-Robot-Lab-HarmonyOS",
+      "repository": "AYproject/XIAO-Robot-Lab-HarmonyOS",
+      "repository_url": "https://github.com/AYproject/XIAO-Robot-Lab-HarmonyOS",
+      "description": "Native HarmonyOS 7.0 (ArkTS/ArkUI) companion app & ESP32-S3 firmware for Seeed Studio XIAO Robot Kit — meet Spark, an embodied OLED desktop pet.",
+      "license": "NOASSERTION",
+      "stars": 0,
+      "has_hap": true
+    },
     {
       "app_name": "MC4HOS",
       "repository": "BytinIsDead/MC4HOS",
@@ -9,6 +18,15 @@
       "description": "Minecraft For harmonyos/openharmony,ON HIATUS DUE TO MY PC UNABLE TO DO QA TESTING ANYMORE",
       "license": "NOASSERTION",
       "stars": 1,
+      "has_hap": true
+    },
+    {
+      "app_name": "kelivo",
+      "repository": "Chevey339/kelivo",
+      "repository_url": "https://github.com/Chevey339/kelivo",
+      "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
+      "license": "AGPL-3.0",
+      "stars": 5189,
       "has_hap": true
     },
     {
@@ -21,12 +39,12 @@
       "has_hap": true
     },
     {
-      "app_name": "openwebui-harmonyos",
-      "repository": "HUAYIN2008/openwebui-harmonyos",
-      "repository_url": "https://github.com/HUAYIN2008/openwebui-harmonyos",
-      "description": "Open WebUI 的 HarmonyOS 客户端，填自己的服务器地址就能用",
-      "license": "",
-      "stars": 1,
+      "app_name": "EchoMusic_OHOS",
+      "repository": "HU-WEITAO/EchoMusic_OHOS",
+      "repository_url": "https://github.com/HU-WEITAO/EchoMusic_OHOS",
+      "description": "🎵 EchoMusic 的 HarmonyOS（鸿蒙）移植版｜本仓库是开源项目 hoowhoami/EchoMusic 的鸿蒙移植版本，非原创，遵循上游 GPL-3.0 协议。播放器本体全部来自上游，本仓库只做平台适配。",
+      "license": "GPL-3.0",
+      "stars": 4,
       "has_hap": true
     },
     {
@@ -39,6 +57,15 @@
       "has_hap": true
     },
     {
+      "app_name": "harmonyos",
+      "repository": "KettuAI/harmonyos",
+      "repository_url": "https://github.com/KettuAI/harmonyos",
+      "description": "Kettu for HarmonyOS (Community-Driven) — native ArkTS & ArkUI companion for Claude Code, Codex, OpenCode, and 40+ coding agents on your computers, end-to-end encrypted.",
+      "license": "AGPL-3.0",
+      "stars": 6,
+      "has_hap": true
+    },
+    {
       "app_name": "hap-installer",
       "repository": "LMV475/hap-installer",
       "repository_url": "https://github.com/LMV475/hap-installer",
@@ -48,21 +75,21 @@
       "has_hap": true
     },
     {
-      "app_name": "Bika-HarmonyOS",
-      "repository": "LoMoCatAp/Bika-HarmonyOS",
-      "repository_url": "https://github.com/LoMoCatAp/Bika-HarmonyOS",
-      "description": "鸿蒙原生哔咔客户端",
-      "license": "GPL-3.0",
-      "stars": 102,
+      "app_name": "SecureVault",
+      "repository": "NovanJex/SecureVault",
+      "repository_url": "https://github.com/NovanJex/SecureVault",
+      "description": "🔐 Local-first desktop password manager for Windows, macOS, Linux & HarmonyOS PC (Tauri v2, React 19 & Rust). AES-256-GCM, Argon2id/PBKDF2, KeePass (KDBX), TOTP & encrypted WebDAV sync. Offline by default — connects only for sync or update checks.",
+      "license": "MIT",
+      "stars": 6,
       "has_hap": true
     },
     {
-      "app_name": "bilimusic",
-      "repository": "NaivG/bilimusic",
-      "repository_url": "https://github.com/NaivG/bilimusic",
-      "description": "跨平台的哔哩哔哩音乐播放器",
-      "license": "AGPL-3.0",
-      "stars": 334,
+      "app_name": "SecureVault-Mobile",
+      "repository": "NovanJex/SecureVault-Mobile",
+      "repository_url": "https://github.com/NovanJex/SecureVault-Mobile",
+      "description": "🔐 Local-first mobile password manager & 2FA authenticator for HarmonyOS NEXT, Android & iOS — native ArkUI, Compose & SwiftUI over a shared Rust core. AES-256-GCM, Argon2id, KeePass (KDBX4), TOTP & encrypted WebDAV sync. 100% compatible with SecureVault Desktop.",
+      "license": "MIT",
+      "stars": 1,
       "has_hap": true
     },
     {
@@ -72,24 +99,6 @@
       "description": "KaihongOS (OpenHarmony) x86 本地文件管理器 - ArkTS 纯本地应用，含签名 HAP",
       "license": "MIT",
       "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "PuraPily-for-OHOS-x86_64",
-      "repository": "Positive2007/PuraPily-for-OHOS-x86_64",
-      "repository_url": "https://github.com/Positive2007/PuraPily-for-OHOS-x86_64",
-      "description": "PuraPily 的 OpenHarmony API 23 / 开鸿（KaihongOS）x86_64 适配分支，基于 aryue/PuraPily v2.7.5（GPL-3.0）",
-      "license": "GPL-3.0",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "desk-mate",
-      "repository": "SupremacySakura/desk-mate",
-      "repository_url": "https://github.com/SupremacySakura/desk-mate",
-      "description": "桌伴副屏（DeskMate）：一根 USB-C 线，将鸿蒙（HarmonyOS NEXT）与 Android 平板/手机变成 macOS / Windows 的 120Hz 独立扩展副屏，支持多设备并接、四模式反向触控与有线音频路由。",
-      "license": "NOASSERTION",
-      "stars": 85,
       "has_hap": true
     },
     {
@@ -107,7 +116,7 @@
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 177,
+      "stars": 181,
       "has_hap": true
     },
     {
@@ -117,6 +126,15 @@
       "description": "LivePool · 直播聚合播放器 —— 开源的第三方多平台直播聚合播放器（HarmonyOS NEXT 移植版，AGPL-3.0）",
       "license": "AGPL-3.0",
       "stars": 4,
+      "has_hap": true
+    },
+    {
+      "app_name": "XGhub",
+      "repository": "biubiup0/XGhub",
+      "repository_url": "https://github.com/biubiup0/XGhub",
+      "description": "XGhub — 鸿蒙版 guoapp 二改（HarmonyOS HAP + 独立站源模块 ZIP 下载安装）",
+      "license": "GPL-3.0",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -138,21 +156,12 @@
       "has_hap": true
     },
     {
-      "app_name": "HarmonyWatchAssistant",
-      "repository": "fanyantao4110/HarmonyWatchAssistant",
-      "repository_url": "https://github.com/fanyantao4110/HarmonyWatchAssistant",
-      "description": "华为手表（FIT/GT 系列）应用与表盘管理工具，HarmonyOS NEXT 原生实现：蓝牙协议、AGC 在线签名、一键安装",
-      "license": "MIT",
-      "stars": 0,
-      "has_hap": true
-    },
-    {
       "app_name": "EcoHub-for-OHOS",
       "repository": "fe-spark/EcoHub-for-OHOS",
       "repository_url": "https://github.com/fe-spark/EcoHub-for-OHOS",
       "description": "EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源",
       "license": "NOASSERTION",
-      "stars": 40,
+      "stars": 41,
       "has_hap": true
     },
     {
@@ -188,7 +197,7 @@
       "repository_url": "https://github.com/harmony-on-android/HOA",
       "description": "Run OpenHarmony hap on Android",
       "license": "",
-      "stars": 852,
+      "stars": 855,
       "has_hap": true
     },
     {
@@ -201,21 +210,21 @@
       "has_hap": true
     },
     {
-      "app_name": "osmium-next",
-      "repository": "heing8848/osmium-next",
-      "repository_url": "https://github.com/heing8848/osmium-next",
-      "description": "4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR 极速文件传输、跨设备信息传递助手、秒级超级虚拟屏 · Windows / macOS(ARM+Intel) / iOS & iPad / Android / 鸿蒙 HarmonyOS NEXT · Free open-source UU远程/ToDesk/向日葵/Parsec/Moonlight/RustDesk/AnyDesk alternative",
-      "license": "MIT",
-      "stars": 13,
-      "has_hap": true
-    },
-    {
       "app_name": "hap-debug-installer",
       "repository": "houzijun3/hap-debug-installer",
       "repository_url": "https://github.com/houzijun3/hap-debug-installer",
       "description": "HAP调测安装器 · HarmonyOS 本机安装、安装历史与到期前续签",
       "license": "AGPL-3.0",
       "stars": 2,
+      "has_hap": true
+    },
+    {
+      "app_name": "qgram-releases",
+      "repository": "jvkdhb/qgram-releases",
+      "repository_url": "https://github.com/jvkdhb/qgram-releases",
+      "description": "QGram for HarmonyOS - release installers only (unsigned HAP). Source is not public.",
+      "license": "",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -251,7 +260,7 @@
       "repository_url": "https://github.com/levinrinco/Clash-Mate-for-HarmonyOS",
       "description": "HarmonyOS 原生 Clash 客户端，基于 mihomo。IPv4/IPv6 双栈，支持桌面卡片、长时任务保活、实况窗、订阅与节点测速；Releases 提供未签名 HAP。",
       "license": "GPL-3.0",
-      "stars": 54,
+      "stars": 56,
       "has_hap": true
     },
     {
@@ -270,15 +279,6 @@
       "description": "Priority Pass+ for HarmonyOS NEXT — official unsigned .hap release binaries (com.cex.ppp)",
       "license": "",
       "stars": 0,
-      "has_hap": true
-    },
-    {
-      "app_name": "qilo-hap",
-      "repository": "llnode/qilo-hap",
-      "repository_url": "https://github.com/llnode/qilo-hap",
-      "description": "Qilo for HarmonyOS NEXT — Unsigned HAP Releases",
-      "license": "",
-      "stars": 2,
       "has_hap": true
     },
     {
@@ -345,15 +345,6 @@
       "has_hap": true
     },
     {
-      "app_name": "Harmonios",
-      "repository": "oboard/Harmonios",
-      "repository_url": "https://github.com/oboard/Harmonios",
-      "description": "Open an app. You're in iOS too.",
-      "license": "AGPL-3.0",
-      "stars": 100,
-      "has_hap": true
-    },
-    {
       "app_name": "harmony-next-pipeline",
       "repository": "ohosvscode/harmony-next-pipeline",
       "repository_url": "https://github.com/ohosvscode/harmony-next-pipeline",
@@ -372,15 +363,6 @@
       "has_hap": true
     },
     {
-      "app_name": "UUHarmony",
-      "repository": "real-LEONEAST/UUHarmony",
-      "repository_url": "https://github.com/real-LEONEAST/UUHarmony",
-      "description": "面向鸿蒙手机、折叠屏、平板与电脑的开源远程桌面工具，兼容网易 UU 远程，支持多屏远控、远程光标、按键方案、文件传输与端口映射。",
-      "license": "GPL-3.0",
-      "stars": 6,
-      "has_hap": true
-    },
-    {
       "app_name": "ShuYoHarmony",
       "repository": "rskzayton/ShuYoHarmony",
       "repository_url": "https://github.com/rskzayton/ShuYoHarmony",
@@ -390,10 +372,10 @@
       "has_hap": true
     },
     {
-      "app_name": "crossdesk-harmony-builder",
-      "repository": "seabodylibra/crossdesk-harmony-builder",
-      "repository_url": "https://github.com/seabodylibra/crossdesk-harmony-builder",
-      "description": "Automated HarmonyOS mobile/tablet unsigned HAP builder tracking upstream kunkundi/crossdesk releases",
+      "app_name": "lightcraft-hmos",
+      "repository": "shaliuxin/lightcraft-hmos",
+      "repository_url": "https://github.com/shaliuxin/lightcraft-hmos",
+      "description": "LightCraft (Rust + egui non-destructive photo/RAW developer) ported to HarmonyOS: full 简体中文 UI with system-language auto-detection, dual-ABI (arm64-v8a + x86_64) HAP.",
       "license": "",
       "stars": 0,
       "has_hap": true
@@ -462,10 +444,28 @@
       "has_hap": true
     },
     {
+      "app_name": "Breeze-ohos",
+      "repository": "tianmeng-xiu/Breeze-ohos",
+      "repository_url": "https://github.com/tianmeng-xiu/Breeze-ohos",
+      "description": "HarmonyOS / OpenHarmony 原生漫画阅读器：ArkTS 应用 + Rust 编写的 QuickJS 插件引擎，移植自 Flutter 版 Breeze。",
+      "license": "GPL-3.0",
+      "stars": 1,
+      "has_hap": true
+    },
+    {
       "app_name": "artcraft-harmonyos",
       "repository": "tzhazuma/artcraft-harmonyos",
       "repository_url": "https://github.com/tzhazuma/artcraft-harmonyos",
       "description": "ArtCraft apps' Rust cores on native OpenHarmony/HarmonyOS (.hap, arm64-v8a): cross-compiled upstream core crates + ArkUI shells + GitHub Actions signed releases",
+      "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "artcraft-harmonyos-extra",
+      "repository": "tzhazuma/artcraft-harmonyos-extra",
+      "repository_url": "https://github.com/tzhazuma/artcraft-harmonyos-extra",
+      "description": "ArtCraft remaining suite native OpenHarmony .hap ports (PDFCraft, FigCraft, DeckCraft, MailCraft)",
       "license": "",
       "stars": 0,
       "has_hap": true
@@ -476,6 +476,15 @@
       "repository_url": "https://github.com/tzhazuma/craft-launcher-harmonyos",
       "description": "Craft Launcher (storytold/craft-launcher) core ported to native OpenHarmony/HarmonyOS: Rust artcraft-launcher-core -> C ABI -> NAPI -> ArkUI .hap (arm64-v8a)",
       "license": "Apache-2.0",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "freecad-harmonyos",
+      "repository": "tzhazuma/freecad-harmonyos",
+      "repository_url": "https://github.com/tzhazuma/freecad-harmonyos",
+      "description": "FreeCAD 26.3 non-GUI core (Base+App+Part/OCCT) + CPython 3.11.9 cross-compiled for OpenHarmony arm64, ArkUI workbench .hap",
+      "license": "",
       "stars": 0,
       "has_hap": true
     },
@@ -493,6 +502,24 @@
       "repository": "tzhazuma/notecraft-harmonyos",
       "repository_url": "https://github.com/tzhazuma/notecraft-harmonyos",
       "description": "NoteCraft (AlienTechSoftware/notecraft) — native OpenHarmony/HarmonyOS .hap port (arm64-v8a, Rust core via NAPI + ArkUI)",
+      "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "Android-SSH-Codex",
+      "repository": "wkj2333666/Android-SSH-Codex",
+      "repository_url": "https://github.com/wkj2333666/Android-SSH-Codex",
+      "description": "Codex Desktop-style mobile UI that securely controls remote Codex over SSH on Android and OpenHarmony",
+      "license": "MIT",
+      "stars": 4,
+      "has_hap": true
+    },
+    {
+      "app_name": "tizhou-harmony",
+      "repository": "zeal-hope-love/tizhou-harmony",
+      "repository_url": "https://github.com/zeal-hope-love/tizhou-harmony",
+      "description": "题舟的 HarmonyOS ArkTS WebView 外壳：沉浸式系统栏、原生下载、更新检查与外链桥接。",
       "license": "",
       "stars": 0,
       "has_hap": true
