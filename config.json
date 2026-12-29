@@ -5,7 +5,9 @@
     "HarmonyOS hap",
     "OpenHarmony hap"
   ],
-  "seed_repositories": [],
+  "seed_repositories": [
+    "se-planet/FlClash-HarmonyOS"
+  ],
   "excluded_repositories": [],
   "max_repositories_per_query": 40,
   "max_releases_per_repository": 100,
