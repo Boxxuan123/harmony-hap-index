@@ -5,7 +5,9 @@
     "HarmonyOS hap",
     "OpenHarmony hap"
   ],
-  "seed_repositories": [],
+  "seed_repositories": [
+    "fanxu1218/HappVpnOpen"
+  ],
   "excluded_repositories": [],
   "max_repositories_per_query": 40,
   "max_releases_per_repository": 100,
