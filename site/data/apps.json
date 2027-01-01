@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-31T09:25:42+00:00",
-  "count": 49,
+  "generated_at": "2027-01-01T09:46:05+00:00",
+  "count": 64,
   "apps": [
+    {
+      "app_name": "CFLark-Harmony",
+      "repository": "Bailin-Love/CFLark-Harmony",
+      "repository_url": "https://github.com/Bailin-Love/CFLark-Harmony",
+      "description": "CFLark（CFLark-Harmony）：鸿蒙 HarmonyOS NEXT 原生 Cloudflare 节点优选工具（ArkTS/ArkUI，Stage 模型）。TCP 初筛 → 数据中心识别 → 下载测速 → 加权排序，支持 IPv6、域名端到端校验、edgetunnel 订阅自动上传与网络诊断；提供 HAP/APP 安装包。",
+      "license": "",
+      "stars": 37,
+      "has_hap": true
+    },
     {
       "app_name": "PanoVivid-Releases",
       "repository": "DSHwithdsh/PanoVivid-Releases",
@@ -9,6 +18,60 @@
       "description": "幻瞳界域 · HarmonyOS 全景与 HDR 视频播放器 · HAP 下载与版本更新日志",
       "license": "",
       "stars": 1,
+      "has_hap": true
+    },
+    {
+      "app_name": "folia-harmonyos",
+      "repository": "EVA-Hollow001/folia-harmonyos",
+      "repository_url": "https://github.com/EVA-Hollow001/folia-harmonyos",
+      "description": "Folia HarmonyOS 深度定制版（平板 Electron + 手机 ArkUI 双端移植，基于 chthollyphile/folia-major，AGPL-3.0）",
+      "license": "AGPL-3.0",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "dshmobile",
+      "repository": "EasySSHCN/dshmobile",
+      "repository_url": "https://github.com/EasySSHCN/dshmobile",
+      "description": "DSH Mobile: HarmonyOS NEXT and Android companion for DeepSeek Harness",
+      "license": "MIT",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "MatchdaySiu",
+      "repository": "FakeCarinoS/MatchdaySiu",
+      "repository_url": "https://github.com/FakeCarinoS/MatchdaySiu",
+      "description": "HarmonyOS football fixtures, standings and club hub app (ArkTS + ArkUI)",
+      "license": "Apache-2.0",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "counter",
+      "repository": "Fourleven/counter",
+      "repository_url": "https://github.com/Fourleven/counter",
+      "description": "HarmonyOS client for your own Hermes Agent: chat, rooms, approvals, notifications and an in-app tailnet connection.",
+      "license": "GPL-3.0",
+      "stars": 2,
+      "has_hap": true
+    },
+    {
+      "app_name": "orca-harmony",
+      "repository": "Gelis826/orca-harmony",
+      "repository_url": "https://github.com/Gelis826/orca-harmony",
+      "description": "Orcea — Community HarmonyOS NEXT (API 22+ / 26, ArkTS) port of stablyai/orca Mobile via non-invasive ArkWeb + JSBridge adapter (Phone / Tablet / 2-in-1)",
+      "license": "NOASSERTION",
+      "stars": 11,
+      "has_hap": true
+    },
+    {
+      "app_name": "KgdDesk",
+      "repository": "KGDJudy/KgdDesk",
+      "repository_url": "https://github.com/KGDJudy/KgdDesk",
+      "description": "KgdDesk 远程控制软件 · 自用远程桌面套件：鸿蒙手机/平板客户端 + Windows 被控端 + 鸿蒙 PC 被控端",
+      "license": "",
+      "stars": 5,
       "has_hap": true
     },
     {
@@ -27,6 +90,42 @@
       "description": "在手机上为鸿蒙应用签名、安装与管理调试证书，无需 PC。",
       "license": "Apache-2.0",
       "stars": 33,
+      "has_hap": true
+    },
+    {
+      "app_name": "HarmonyOS-EhViewer",
+      "repository": "MinamiJogen/HarmonyOS-EhViewer",
+      "repository_url": "https://github.com/MinamiJogen/HarmonyOS-EhViewer",
+      "description": "鸿蒙 EhViewer / HarmonyOS 原生 EhViewer 客户端，ArkTS 开发，支持 HarmonyOS 7+",
+      "license": "Apache-2.0",
+      "stars": 73,
+      "has_hap": true
+    },
+    {
+      "app_name": "bilimusic",
+      "repository": "NaivG/bilimusic",
+      "repository_url": "https://github.com/NaivG/bilimusic",
+      "description": "跨平台的哔哩哔哩音乐播放器",
+      "license": "AGPL-3.0",
+      "stars": 386,
+      "has_hap": true
+    },
+    {
+      "app_name": "SecureVault",
+      "repository": "NovanJex/SecureVault",
+      "repository_url": "https://github.com/NovanJex/SecureVault",
+      "description": "🔐 Local-first desktop password manager for Windows, macOS, Linux & HarmonyOS PC (Tauri v2, React 19 & Rust). AES-256-GCM, Argon2id/PBKDF2, KeePass (KDBX), TOTP & encrypted WebDAV sync. Offline by default — connects only for sync or update checks.",
+      "license": "MIT",
+      "stars": 6,
+      "has_hap": true
+    },
+    {
+      "app_name": "SecureVault-Mobile",
+      "repository": "NovanJex/SecureVault-Mobile",
+      "repository_url": "https://github.com/NovanJex/SecureVault-Mobile",
+      "description": "🔐 Local-first mobile password manager & 2FA authenticator for HarmonyOS NEXT, Android & iOS — native ArkUI, Compose & SwiftUI over a shared Rust core. AES-256-GCM, Argon2id, KeePass (KDBX4), TOTP & encrypted WebDAV sync. 100% compatible with SecureVault Desktop.",
+      "license": "MIT",
+      "stars": 2,
       "has_hap": true
     },
     {
@@ -53,7 +152,7 @@
       "repository_url": "https://github.com/VOD-Studio/ArkClash",
       "description": "原生 HarmonyOS NEXT 代理客户端：mihomo 内核，ArkTS/ArkUI 界面，交互参考 FlClash",
       "license": "GPL-3.0",
-      "stars": 204,
+      "stars": 210,
       "has_hap": true
     },
     {
@@ -66,12 +165,12 @@
       "has_hap": true
     },
     {
-      "app_name": "Mihu",
-      "repository": "YasinTian/Mihu",
-      "repository_url": "https://github.com/YasinTian/Mihu",
-      "description": "100% open-source HarmonyOS NEXT native proxy client powered by mihomo",
+      "app_name": "LxMine",
+      "repository": "YuriLin1028/LxMine",
+      "repository_url": "https://github.com/YuriLin1028/LxMine",
+      "description": "LxMine：融合 LX Music 音源与 Mineradio 沉浸视觉的跨端音乐播放器（Windows / HarmonyOS）",
       "license": "GPL-3.0",
-      "stars": 0,
+      "stars": 69,
       "has_hap": true
     },
     {
@@ -80,7 +179,7 @@
       "repository_url": "https://github.com/biubiup0/XGhub",
       "description": "XGhub — 鸿蒙版 guoapp 二改（HarmonyOS HAP + 独立站源模块 ZIP 下载安装）",
       "license": "GPL-3.0",
-      "stars": 2,
+      "stars": 4,
       "has_hap": true
     },
     {
@@ -93,12 +192,12 @@
       "has_hap": true
     },
     {
-      "app_name": "PiliNara",
-      "repository": "dev4harmony/PiliNara",
-      "repository_url": "https://github.com/dev4harmony/PiliNara",
-      "description": "PiliNara ported to HarmonyOS (ohos-Flutter). PiliPlus-based ohos platform layer merged into the PiliNara product codebase.",
-      "license": "GPL-3.0",
-      "stars": 107,
+      "app_name": "HappVpnOpen",
+      "repository": "fanxu1218/HappVpnOpen",
+      "repository_url": "https://github.com/fanxu1218/HappVpnOpen",
+      "description": "HappyVPN 是鸿蒙（HarmonyOS NEXT）原生 VPN 与代理客户端，支持订阅管理、节点测速和规则分流，需自备节点。鸿蒙 PC / 2in1 用户可在 Releases 下载 Developer ID 签名的 HAP 安装包。",
+      "license": "",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -107,7 +206,7 @@
       "repository_url": "https://github.com/fe-spark/EcoHub-for-OHOS",
       "description": "EcoHub原生客户端，提供极致流畅的多源聚合观影体验，支持灵活配置与切换私有软件源",
       "license": "NOASSERTION",
-      "stars": 41,
+      "stars": 42,
       "has_hap": true
     },
     {
@@ -143,16 +242,25 @@
       "repository_url": "https://github.com/harmony-on-android/HOA",
       "description": "Run OpenHarmony hap on Android",
       "license": "",
-      "stars": 861,
+      "stars": 865,
       "has_hap": true
     },
     {
-      "app_name": "nxohos",
-      "repository": "hashiqi12138/nxohos",
-      "repository_url": "https://github.com/hashiqi12138/nxohos",
-      "description": "Switch games natively on HarmonyOS NEXT: NSO AArch64 static rewrite + Horizon HLE + NVN-to-Vulkan replay. Zelda BOTW runs on device (M1 baseline).",
-      "license": "NOASSERTION",
-      "stars": 22,
+      "app_name": "osmium-next",
+      "repository": "heing8848/osmium-next",
+      "repository_url": "https://github.com/heing8848/osmium-next",
+      "description": "4K 240FPS 免费开源远程桌面 & Tailscale 原生直连｜支持 3D 游戏硬件 HID 键鼠、BBR 极速文件传输、跨设备信息传递助手、秒级超级虚拟屏 · Windows / macOS(ARM+Intel) / iOS & iPad / Android / 鸿蒙 HarmonyOS NEXT · Free open-source UU远程/ToDesk/向日葵/Parsec/Moonlight/RustDesk/AnyDesk alternative",
+      "license": "MIT",
+      "stars": 16,
+      "has_hap": true
+    },
+    {
+      "app_name": "qgram-releases",
+      "repository": "jvkdhb/qgram-releases",
+      "repository_url": "https://github.com/jvkdhb/qgram-releases",
+      "description": "QGram for HarmonyOS - release installers only (unsigned HAP). Source is not public.",
+      "license": "",
+      "stars": 0,
       "has_hap": true
     },
     {
@@ -170,6 +278,15 @@
       "repository_url": "https://github.com/kdada/mario-csharp",
       "description": "Super Mario Bros. study remake in Godot C#, with 32 stages and unsigned OpenHarmony HAP builds",
       "license": "",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "xiaoyi-harmony-voice",
+      "repository": "laodou-xiaoyi/xiaoyi-harmony-voice",
+      "repository_url": "https://github.com/laodou-xiaoyi/xiaoyi-harmony-voice",
+      "description": "小逸鸿蒙双模式：一部手机，做 AI 的眼睛、耳朵、嘴巴，也做电脑的麦克风和音箱。逸穹工作室（Elyrium）｜作者：老豆、小逸",
+      "license": "Apache-2.0",
       "stars": 0,
       "has_hap": true
     },
@@ -197,7 +314,7 @@
       "repository_url": "https://github.com/llnode/Musique",
       "description": "Musique for HarmonyOS NEXT (com.cex.musique) — Local Apple Music & YouTube Music playback + optional qCloud lossless, official unsigned .hap releases",
       "license": "",
-      "stars": 2,
+      "stars": 3,
       "has_hap": true
     },
     {
@@ -255,6 +372,15 @@
       "has_hap": true
     },
     {
+      "app_name": "ente-auth-harmonyos",
+      "repository": "october-pig/ente-auth-harmonyos",
+      "repository_url": "https://github.com/october-pig/ente-auth-harmonyos",
+      "description": "Native ArkTS / ArkUI port of Ente Auth for HarmonyOS — unofficial community project. Alpha / Work in Progress.",
+      "license": "AGPL-3.0",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
       "app_name": "harmony-next-pipeline",
       "repository": "ohosvscode/harmony-next-pipeline",
       "repository_url": "https://github.com/ohosvscode/harmony-next-pipeline",
@@ -278,6 +404,15 @@
       "repository_url": "https://github.com/qiorz/aegisub-ohos",
       "description": "Aegisub port to HarmonyOS (OHOS) arm64",
       "license": "BSD-3-Clause",
+      "stars": 0,
+      "has_hap": true
+    },
+    {
+      "app_name": "fenwing",
+      "repository": "qiorz/fenwing",
+      "repository_url": "https://github.com/qiorz/fenwing",
+      "description": "Fenwing 2.0.0 — Gecko 153.9 ESR browser for HarmonyOS 7 arm64 tablets and 2-in-1s. ArkTS + WebRender. Unofficial, not affiliated with Mozilla.",
+      "license": "MPL-2.0",
       "stars": 0,
       "has_hap": true
     },
@@ -350,7 +485,7 @@
       "repository_url": "https://github.com/taslord/KomiStore-HarmonyOS",
       "description": "Komi Store 鸿蒙版（HarmonyOS 7 / API 26 原生 ArkTS）：GitHub 开源软件搜索、镜像加速下载（启动测速、手动选线、断点续传）、README 排版还原与软件内打开链接、本地离线翻译、GitHub 网页登录",
       "license": "Apache-2.0",
-      "stars": 11,
+      "stars": 17,
       "has_hap": true
     },
     {
@@ -440,7 +575,7 @@
       "repository_url": "https://github.com/ykandbl/ClashBox-Enhanced",
       "description": "HarmonyOS NEXT ClashBox self-maintained enhanced branch with improved VPN stability, subscription compatibility, node testing, and unsigned HAP releases",
       "license": "",
-      "stars": 32,
+      "stars": 34,
       "has_hap": true
     }
   ]
